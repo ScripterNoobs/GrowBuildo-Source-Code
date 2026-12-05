@@ -1,11 +1,8 @@
-# Growbuildo — C++ kaynak (özel depo)
+# Growbuildo — C++
 
 Growbuildo.exe istemcisinin C++'a yeniden yapılmış kaynak ağacı. Çevrilen fonksiyonlar
 GCC 16.2 ile derlenir ve orijinal görüntünün üzerine bağlanır (hibrit build). Henüz
 çevrilmemiş fonksiyonlar orijinal makine koduyla çalışmaya devam eder.
-
-> Bu depo **özeldir**. İçeriği orijinal programdan türetilmiştir; yayın hakkı olmadan
-> herkese açık hale getirilmemelidir.
 
 ## Durum
 
