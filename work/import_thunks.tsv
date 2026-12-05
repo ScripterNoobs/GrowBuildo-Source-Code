@@ -1,0 +1,506 @@
+name	dll	iat_va	thunk_va
+CryptAcquireContextA	ADVAPI32.dll	0x140df4298	
+CryptCreateHash	ADVAPI32.dll	0x140df42a0	
+CryptDestroyHash	ADVAPI32.dll	0x140df42a8	
+CryptGetHashParam	ADVAPI32.dll	0x140df42b0	
+CryptHashData	ADVAPI32.dll	0x140df42b8	0x140b44658
+CryptReleaseContext	ADVAPI32.dll	0x140df42c0	
+BCryptCloseAlgorithmProvider	bcrypt.dll	0x140df42d0	0x1409c3b38
+BCryptCreateHash	bcrypt.dll	0x140df42d8	0x1409c3b30
+BCryptDestroyHash	bcrypt.dll	0x140df42e0	0x1409c3b28
+BCryptFinishHash	bcrypt.dll	0x140df42e8	0x1409c3b20
+BCryptGenRandom	bcrypt.dll	0x140df42f0	0x1409c3b18
+BCryptGetProperty	bcrypt.dll	0x140df42f8	0x1409c3b10
+BCryptHashData	bcrypt.dll	0x140df4300	0x1409c3b08
+BCryptOpenAlgorithmProvider	bcrypt.dll	0x140df4308	0x1409c3b00
+CertAddCertificateContextToStore	CRYPT32.dll	0x140df4318	
+CertCloseStore	CRYPT32.dll	0x140df4320	
+CertCreateCertificateChainEngine	CRYPT32.dll	0x140df4328	
+CertEnumCertificatesInStore	CRYPT32.dll	0x140df4330	
+CertFindCertificateInStore	CRYPT32.dll	0x140df4338	
+CertFindExtension	CRYPT32.dll	0x140df4340	
+CertFreeCertificateChain	CRYPT32.dll	0x140df4348	
+CertFreeCertificateChainEngine	CRYPT32.dll	0x140df4350	
+CertFreeCertificateContext	CRYPT32.dll	0x140df4358	
+CertGetCertificateChain	CRYPT32.dll	0x140df4360	
+CertGetNameStringA	CRYPT32.dll	0x140df4368	
+CertOpenStore	CRYPT32.dll	0x140df4370	
+CryptDecodeObjectEx	CRYPT32.dll	0x140df4378	
+CryptQueryObject	CRYPT32.dll	0x140df4380	
+CryptStringToBinaryA	CRYPT32.dll	0x140df4388	
+PFXImportCertStore	CRYPT32.dll	0x140df4390	
+GetAdaptersAddresses	IPHLPAPI.DLL	0x140df43a0	0x1409c3af8
+if_nametoindex	IPHLPAPI.DLL	0x140df43a8	0x1409c3af0
+AcquireSRWLockExclusive	KERNEL32.dll	0x140df43b8	0x1409c3b50
+CloseHandle	KERNEL32.dll	0x140df43c0	
+CreateDirectoryA	KERNEL32.dll	0x140df43c8	
+CreateDirectoryW	KERNEL32.dll	0x140df43d0	
+CreateFileA	KERNEL32.dll	0x140df43d8	
+CreateFileW	KERNEL32.dll	0x140df43e0	
+CreateHardLinkW	KERNEL32.dll	0x140df43e8	
+CreateThread	KERNEL32.dll	0x140df43f0	
+DeleteCriticalSection	KERNEL32.dll	0x140df43f8	
+DeleteFileA	KERNEL32.dll	0x140df4400	
+DeleteFileW	KERNEL32.dll	0x140df4408	
+EnterCriticalSection	KERNEL32.dll	0x140df4410	
+FileTimeToSystemTime	KERNEL32.dll	0x140df4418	
+FindClose	KERNEL32.dll	0x140df4420	
+FindFirstFileA	KERNEL32.dll	0x140df4428	
+FindFirstFileW	KERNEL32.dll	0x140df4430	
+FindNextFileA	KERNEL32.dll	0x140df4438	
+FindNextFileW	KERNEL32.dll	0x140df4440	
+FlushFileBuffers	KERNEL32.dll	0x140df4448	
+FormatMessageA	KERNEL32.dll	0x140df4450	
+GetCurrentProcessId	KERNEL32.dll	0x140df4458	
+GetCurrentThreadId	KERNEL32.dll	0x140df4460	
+GetDiskFreeSpaceExW	KERNEL32.dll	0x140df4468	
+GetEnvironmentVariableA	KERNEL32.dll	0x140df4470	
+GetFileAttributesA	KERNEL32.dll	0x140df4478	
+GetFileAttributesExA	KERNEL32.dll	0x140df4480	
+GetFileAttributesExW	KERNEL32.dll	0x140df4488	
+GetFileAttributesW	KERNEL32.dll	0x140df4490	
+GetFileInformationByHandle	KERNEL32.dll	0x140df4498	
+GetFileSizeEx	KERNEL32.dll	0x140df44a0	
+GetFileType	KERNEL32.dll	0x140df44a8	
+GetFinalPathNameByHandleA	KERNEL32.dll	0x140df44b0	
+GetFullPathNameA	KERNEL32.dll	0x140df44b8	
+GetFullPathNameW	KERNEL32.dll	0x140df44c0	
+GetLastError	KERNEL32.dll	0x140df44c8	
+GetLocaleInfoA	KERNEL32.dll	0x140df44d0	
+GetLocaleInfoEx	KERNEL32.dll	0x140df44d8	
+GetModuleFileNameA	KERNEL32.dll	0x140df44e0	
+GetModuleFileNameW	KERNEL32.dll	0x140df44e8	
+GetModuleHandleA	KERNEL32.dll	0x140df44f0	
+GetProcAddress	KERNEL32.dll	0x140df44f8	
+GetStdHandle	KERNEL32.dll	0x140df4500	
+GetSystemTimeAsFileTime	KERNEL32.dll	0x140df4508	
+GetTempPathW	KERNEL32.dll	0x140df4510	
+GetTickCount	KERNEL32.dll	0x140df4518	
+GetTimeZoneInformation	KERNEL32.dll	0x140df4520	
+GetVolumeInformationA	KERNEL32.dll	0x140df4528	
+GlobalAlloc	KERNEL32.dll	0x140df4530	
+GlobalLock	KERNEL32.dll	0x140df4538	
+GlobalUnlock	KERNEL32.dll	0x140df4540	
+InitializeConditionVariable	KERNEL32.dll	0x140df4548	
+InitializeCriticalSection	KERNEL32.dll	0x140df4550	
+InitializeCriticalSectionEx	KERNEL32.dll	0x140df4558	
+LeaveCriticalSection	KERNEL32.dll	0x140df4560	
+LocalFree	KERNEL32.dll	0x140df4568	
+MoveFileExA	KERNEL32.dll	0x140df4570	
+MoveFileExW	KERNEL32.dll	0x140df4578	
+MultiByteToWideChar	KERNEL32.dll	0x140df4580	
+PeekNamedPipe	KERNEL32.dll	0x140df4588	
+QueryPerformanceCounter	KERNEL32.dll	0x140df4590	
+QueryPerformanceFrequency	KERNEL32.dll	0x140df4598	0x140b10088
+RaiseException	KERNEL32.dll	0x140df45a0	
+ReadFile	KERNEL32.dll	0x140df45a8	
+ReleaseSRWLockExclusive	KERNEL32.dll	0x140df45b0	0x1409c3b48
+RemoveDirectoryA	KERNEL32.dll	0x140df45b8	
+RemoveDirectoryW	KERNEL32.dll	0x140df45c0	
+RtlCaptureContext	KERNEL32.dll	0x140df45c8	
+RtlLookupFunctionEntry	KERNEL32.dll	0x140df45d0	
+RtlUnwindEx	KERNEL32.dll	0x140df45d8	
+RtlVirtualUnwind	KERNEL32.dll	0x140df45e0	
+SetFileAttributesA	KERNEL32.dll	0x140df45e8	
+SetFileInformationByHandle	KERNEL32.dll	0x140df45f0	
+SetLastError	KERNEL32.dll	0x140df45f8	
+SetUnhandledExceptionFilter	KERNEL32.dll	0x140df4600	
+Sleep	KERNEL32.dll	0x140df4608	
+SleepConditionVariableCS	KERNEL32.dll	0x140df4610	
+SleepEx	KERNEL32.dll	0x140df4618	
+SystemTimeToFileTime	KERNEL32.dll	0x140df4620	
+TlsGetValue	KERNEL32.dll	0x140df4628	
+VerSetConditionMask	KERNEL32.dll	0x140df4630	
+VerifyVersionInfoW	KERNEL32.dll	0x140df4638	
+VirtualProtect	KERNEL32.dll	0x140df4640	
+VirtualQuery	KERNEL32.dll	0x140df4648	
+WaitForMultipleObjects	KERNEL32.dll	0x140df4650	
+WaitForSingleObject	KERNEL32.dll	0x140df4658	
+WaitForSingleObjectEx	KERNEL32.dll	0x140df4660	
+WakeConditionVariable	KERNEL32.dll	0x140df4668	
+WideCharToMultiByte	KERNEL32.dll	0x140df4670	
+WriteFile	KERNEL32.dll	0x140df4678	
+__C_specific_handler	KERNEL32.dll	0x140df4680	0x1409c3b40
+atof	api-ms-win-crt-convert-l1-1-0.dll	0x140df4690	
+atoi	api-ms-win-crt-convert-l1-1-0.dll	0x140df4698	0x1409e1640
+atol	api-ms-win-crt-convert-l1-1-0.dll	0x140df46a0	0x1409e1648
+mbrtowc	api-ms-win-crt-convert-l1-1-0.dll	0x140df46a8	0x1409e1650
+mbstowcs_s	api-ms-win-crt-convert-l1-1-0.dll	0x140df46b0	
+strtod	api-ms-win-crt-convert-l1-1-0.dll	0x140df46b8	0x1409e1658
+strtol	api-ms-win-crt-convert-l1-1-0.dll	0x140df46c0	0x1409e1660
+strtoll	api-ms-win-crt-convert-l1-1-0.dll	0x140df46c8	0x1409e1668
+strtoul	api-ms-win-crt-convert-l1-1-0.dll	0x140df46d0	0x1409e1670
+strtoull	api-ms-win-crt-convert-l1-1-0.dll	0x140df46d8	0x1409e1678
+wcrtomb	api-ms-win-crt-convert-l1-1-0.dll	0x140df46e0	0x1409e1680
+wcstombs_s	api-ms-win-crt-convert-l1-1-0.dll	0x140df46e8	
+__p__environ	api-ms-win-crt-environment-l1-1-0.dll	0x140df46f8	0x1409e1630
+_putenv_s	api-ms-win-crt-environment-l1-1-0.dll	0x140df4700	
+_wgetcwd	api-ms-win-crt-environment-l1-1-0.dll	0x140df4708	
+getenv	api-ms-win-crt-environment-l1-1-0.dll	0x140df4710	0x1409e1638
+_findclose	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4720	0x1409e15d0
+_fstat64	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4728	0x1409e15d8
+_fstat64	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4730	0x1409e15d8
+_fullpath	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4738	
+_lock_file	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4740	0x1409e15e0
+_mkdir	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4748	
+_rmdir	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4750	0x1409e15e8
+_splitpath	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4758	
+_stat64	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4760	
+_stat64i32	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4768	0x1409e15f0
+_unlink	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4770	0x1409e15f8
+_unlink	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4778	0x1409e15f8
+_unlock_file	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4780	0x1409e1600
+_wchdir	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4788	
+_wchmod	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4790	
+_wfindfirst64i32	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df4798	0x1409e1608
+_wfindnext64i32	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df47a0	0x1409e1610
+_wfullpath	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df47a8	0x1409e1618
+_wmkdir	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df47b0	
+_wstat64	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df47b8	
+remove	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df47c0	0x1409e1620
+rename	api-ms-win-crt-filesystem-l1-1-0.dll	0x140df47c8	0x1409e1628
+_set_new_mode	api-ms-win-crt-heap-l1-1-0.dll	0x140df47d8	0x1409e15a8
+calloc	api-ms-win-crt-heap-l1-1-0.dll	0x140df47e0	0x1409e15b0
+free	api-ms-win-crt-heap-l1-1-0.dll	0x140df47e8	0x1409e15b8
+malloc	api-ms-win-crt-heap-l1-1-0.dll	0x140df47f0	0x1409e15c0
+realloc	api-ms-win-crt-heap-l1-1-0.dll	0x140df47f8	0x1409e15c8
+___mb_cur_max_func	api-ms-win-crt-locale-l1-1-0.dll	0x140df4808	0x1409e1590
+_configthreadlocale	api-ms-win-crt-locale-l1-1-0.dll	0x140df4810	0x1409e1598
+localeconv	api-ms-win-crt-locale-l1-1-0.dll	0x140df4818	0x1409e15a0
+setlocale	api-ms-win-crt-locale-l1-1-0.dll	0x140df4820	
+__setusermatherr	api-ms-win-crt-math-l1-1-0.dll	0x140df4830	0x1409e1498
+_fdopen	api-ms-win-crt-math-l1-1-0.dll	0x140df4838	0x1409e14a0
+_fdopen	api-ms-win-crt-math-l1-1-0.dll	0x140df4840	0x1409e14a0
+_hypot	api-ms-win-crt-math-l1-1-0.dll	0x140df4848	0x1409e14a8
+acosf	api-ms-win-crt-math-l1-1-0.dll	0x140df4850	0x1409e14b0
+acos	api-ms-win-crt-math-l1-1-0.dll	0x140df4858	0x1409e14b8
+asin	api-ms-win-crt-math-l1-1-0.dll	0x140df4860	0x1409e14c0
+atan2	api-ms-win-crt-math-l1-1-0.dll	0x140df4868	0x1409e14c8
+atan2f	api-ms-win-crt-math-l1-1-0.dll	0x140df4870	0x1409e14d0
+ceil	api-ms-win-crt-math-l1-1-0.dll	0x140df4878	0x1409e14d8
+ceilf	api-ms-win-crt-math-l1-1-0.dll	0x140df4880	0x1409e14e0
+cos	api-ms-win-crt-math-l1-1-0.dll	0x140df4888	0x1409e14e8
+cosf	api-ms-win-crt-math-l1-1-0.dll	0x140df4890	0x1409e14f0
+exp	api-ms-win-crt-math-l1-1-0.dll	0x140df4898	0x1409e14f8
+floor	api-ms-win-crt-math-l1-1-0.dll	0x140df48a0	0x1409e1500
+floorf	api-ms-win-crt-math-l1-1-0.dll	0x140df48a8	0x1409e1508
+fmod	api-ms-win-crt-math-l1-1-0.dll	0x140df48b0	0x1409e1510
+fmodf	api-ms-win-crt-math-l1-1-0.dll	0x140df48b8	0x1409e1518
+frexp	api-ms-win-crt-math-l1-1-0.dll	0x140df48c0	0x1409e1520
+hypot	api-ms-win-crt-math-l1-1-0.dll	0x140df48c8	0x1409e1528
+log	api-ms-win-crt-math-l1-1-0.dll	0x140df48d0	0x1409e1530
+log10	api-ms-win-crt-math-l1-1-0.dll	0x140df48d8	0x1409e1538
+lround	api-ms-win-crt-math-l1-1-0.dll	0x140df48e0	0x1409e1540
+lroundf	api-ms-win-crt-math-l1-1-0.dll	0x140df48e8	0x1409e1548
+nextafter	api-ms-win-crt-math-l1-1-0.dll	0x140df48f0	0x1409e1550
+pow	api-ms-win-crt-math-l1-1-0.dll	0x140df48f8	0x1409e1558
+round	api-ms-win-crt-math-l1-1-0.dll	0x140df4900	0x1409e1560
+sin	api-ms-win-crt-math-l1-1-0.dll	0x140df4908	0x1409e1568
+sinf	api-ms-win-crt-math-l1-1-0.dll	0x140df4910	0x1409e1570
+sqrt	api-ms-win-crt-math-l1-1-0.dll	0x140df4918	0x1409e1578
+sqrtf	api-ms-win-crt-math-l1-1-0.dll	0x140df4920	0x1409e1580
+tan	api-ms-win-crt-math-l1-1-0.dll	0x140df4928	0x1409e1588
+tanf	api-ms-win-crt-math-l1-1-0.dll	0x140df4930	
+trunc	api-ms-win-crt-math-l1-1-0.dll	0x140df4938	
+truncf	api-ms-win-crt-math-l1-1-0.dll	0x140df4940	
+memchr	api-ms-win-crt-private-l1-1-0.dll	0x140df4950	0x1409e1460
+memcmp	api-ms-win-crt-private-l1-1-0.dll	0x140df4958	0x1409e1468
+memcpy	api-ms-win-crt-private-l1-1-0.dll	0x140df4960	0x1409e1470
+memmove	api-ms-win-crt-private-l1-1-0.dll	0x140df4968	0x1409e1478
+strchr	api-ms-win-crt-private-l1-1-0.dll	0x140df4970	0x1409e1480
+strrchr	api-ms-win-crt-private-l1-1-0.dll	0x140df4978	0x1409e1488
+strstr	api-ms-win-crt-private-l1-1-0.dll	0x140df4980	0x1409e1490
+__p___argc	api-ms-win-crt-runtime-l1-1-0.dll	0x140df4990	0x1409e13d8
+__p___argv	api-ms-win-crt-runtime-l1-1-0.dll	0x140df4998	0x1409e13e0
+_cexit	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49a0	0x1409e13e8
+_configure_narrow_argv	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49a8	0x1409e13f0
+_crt_atexit	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49b0	0x1409e13f8
+_errno	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49b8	0x1409e1400
+_exit	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49c0	0x1409e1408
+_get_errno	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49c8	
+_getpid	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49d0	0x1409e1410
+_initialize_narrow_environment	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49d8	0x1409e1418
+_initterm	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49e0	0x1409e1420
+_initterm_e	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49e8	0x1409e1428
+_set_app_type	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49f0	0x1409e1430
+_set_errno	api-ms-win-crt-runtime-l1-1-0.dll	0x140df49f8	
+_set_invalid_parameter_handler	api-ms-win-crt-runtime-l1-1-0.dll	0x140df4a00	0x1409e1438
+abort	api-ms-win-crt-runtime-l1-1-0.dll	0x140df4a08	0x1409e1440
+exit	api-ms-win-crt-runtime-l1-1-0.dll	0x140df4a10	0x1409e1448
+signal	api-ms-win-crt-runtime-l1-1-0.dll	0x140df4a18	0x1409e1450
+strerror	api-ms-win-crt-runtime-l1-1-0.dll	0x140df4a20	0x1409e1458
+strerror_s	api-ms-win-crt-runtime-l1-1-0.dll	0x140df4a28	
+__acrt_iob_func	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a38	0x1409e12c0
+__p__commode	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a40	0x1409e12c8
+__p__fmode	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a48	0x1409e12d0
+__stdio_common_vfprintf	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a50	0x1409e12d8
+__stdio_common_vsnprintf_s	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a58	0x1409e12e0
+__stdio_common_vsprintf	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a60	0x1409e12e8
+__stdio_common_vsscanf	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a68	0x1409e1788
+_chsize_s	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a70	0x1409e12f0
+_close	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a78	0x1409e12f8
+_close	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a80	0x1409e12f8
+_fileno	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a88	0x1409e1300
+_get_osfhandle	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a90	
+_fileno	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4a98	0x1409e1300
+_fseeki64	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4aa0	
+_fseeki64	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4aa8	
+_fsopen	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4ab0	
+_ftelli64	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4ab8	
+_lseeki64	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4ac0	0x1409e1308
+_lseeki64	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4ac8	0x1409e1308
+_open	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4ad0	0x1409e1318
+_read	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4ad8	0x1409e1320
+_read	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4ae0	0x1409e1320
+_sopen_s	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4ae8	
+_wfopen	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4af0	
+_wopen	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4af8	
+_write	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b00	0x1409e1328
+_write	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b08	0x1409e1328
+fclose	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b10	0x1409e1330
+feof	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b18	0x1409e1338
+ferror	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b20	0x1409e1340
+fflush	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b28	0x1409e1348
+fgetc	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b30	0x1409e1350
+ungetwc	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b38	0x1409e1358
+fgets	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b40	0x1409e1360
+fopen	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b48	0x1409e1368
+fputc	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b50	0x1409e1370
+fputs	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b58	0x1409e1378
+fread	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b60	0x1409e1380
+freopen	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b68	0x1409e1388
+freopen_s	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b70	
+fseek	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b78	0x1409e1390
+ftell	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b80	0x1409e1398
+fwrite	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b88	0x1409e13a0
+getc	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b90	0x1409e13a8
+getwc	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4b98	0x1409e13b0
+putc	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4ba0	0x1409e13b8
+puts	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4ba8	0x1409e1790
+putwc	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4bb0	0x1409e13c0
+setvbuf	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4bb8	0x1409e13c8
+ungetc	api-ms-win-crt-stdio-l1-1-0.dll	0x140df4bc0	0x1409e13d0
+_strdup	api-ms-win-crt-string-l1-1-0.dll	0x140df4bd0	0x1409e1220
+isalnum	api-ms-win-crt-string-l1-1-0.dll	0x140df4bd8	
+isalpha	api-ms-win-crt-string-l1-1-0.dll	0x140df4be0	
+iscntrl	api-ms-win-crt-string-l1-1-0.dll	0x140df4be8	
+isdigit	api-ms-win-crt-string-l1-1-0.dll	0x140df4bf0	0x1409e1228
+isgraph	api-ms-win-crt-string-l1-1-0.dll	0x140df4bf8	
+islower	api-ms-win-crt-string-l1-1-0.dll	0x140df4c00	
+iswctype	api-ms-win-crt-string-l1-1-0.dll	0x140df4c08	
+ispunct	api-ms-win-crt-string-l1-1-0.dll	0x140df4c10	
+isspace	api-ms-win-crt-string-l1-1-0.dll	0x140df4c18	0x1409e1230
+isupper	api-ms-win-crt-string-l1-1-0.dll	0x140df4c20	
+isxdigit	api-ms-win-crt-string-l1-1-0.dll	0x140df4c28	0x1409e1238
+mbrlen	api-ms-win-crt-string-l1-1-0.dll	0x140df4c30	0x1409e1240
+memset	api-ms-win-crt-string-l1-1-0.dll	0x140df4c38	0x1409e1248
+strcmp	api-ms-win-crt-string-l1-1-0.dll	0x140df4c40	0x1409e1250
+strcoll	api-ms-win-crt-string-l1-1-0.dll	0x140df4c48	
+strcpy	api-ms-win-crt-string-l1-1-0.dll	0x140df4c50	0x1409e1780
+strcspn	api-ms-win-crt-string-l1-1-0.dll	0x140df4c58	0x1409e1258
+strlen	api-ms-win-crt-string-l1-1-0.dll	0x140df4c60	0x1409e1260
+strncmp	api-ms-win-crt-string-l1-1-0.dll	0x140df4c68	0x1409e1268
+strncpy_s	api-ms-win-crt-string-l1-1-0.dll	0x140df4c70	
+strnlen	api-ms-win-crt-string-l1-1-0.dll	0x140df4c78	0x1409e1270
+strpbrk	api-ms-win-crt-string-l1-1-0.dll	0x140df4c80	0x1409e1278
+strspn	api-ms-win-crt-string-l1-1-0.dll	0x140df4c88	0x1409e1280
+strxfrm	api-ms-win-crt-string-l1-1-0.dll	0x140df4c90	
+tolower	api-ms-win-crt-string-l1-1-0.dll	0x140df4c98	0x1409e1288
+toupper	api-ms-win-crt-string-l1-1-0.dll	0x140df4ca0	
+towlower	api-ms-win-crt-string-l1-1-0.dll	0x140df4ca8	
+towupper	api-ms-win-crt-string-l1-1-0.dll	0x140df4cb0	
+wcscat	api-ms-win-crt-string-l1-1-0.dll	0x140df4cb8	0x1409e1290
+wcscmp	api-ms-win-crt-string-l1-1-0.dll	0x140df4cc0	0x1409e1298
+wcscoll	api-ms-win-crt-string-l1-1-0.dll	0x140df4cc8	
+wcscpy	api-ms-win-crt-string-l1-1-0.dll	0x140df4cd0	0x1409e12a0
+wcscpy_s	api-ms-win-crt-string-l1-1-0.dll	0x140df4cd8	
+wcslen	api-ms-win-crt-string-l1-1-0.dll	0x140df4ce0	0x1409e12a8
+wcsncmp	api-ms-win-crt-string-l1-1-0.dll	0x140df4ce8	0x1409e12b0
+wcsncpy_s	api-ms-win-crt-string-l1-1-0.dll	0x140df4cf0	
+wcsnlen	api-ms-win-crt-string-l1-1-0.dll	0x140df4cf8	0x1409e12b8
+wcsxfrm	api-ms-win-crt-string-l1-1-0.dll	0x140df4d00	
+wctype	api-ms-win-crt-string-l1-1-0.dll	0x140df4d08	0x140a37508
+_difftime64	api-ms-win-crt-time-l1-1-0.dll	0x140df4d18	0x1409e11e0
+_gmtime64_s	api-ms-win-crt-time-l1-1-0.dll	0x140df4d20	0x1409e11e8
+_localtime64	api-ms-win-crt-time-l1-1-0.dll	0x140df4d28	0x1409e11f0
+_time64	api-ms-win-crt-time-l1-1-0.dll	0x140df4d30	0x1409e11f8
+_wutime64	api-ms-win-crt-time-l1-1-0.dll	0x140df4d38	0x1409e1200
+clock	api-ms-win-crt-time-l1-1-0.dll	0x140df4d40	0x1409e1208
+strftime	api-ms-win-crt-time-l1-1-0.dll	0x140df4d48	0x1409e1210
+wcsftime	api-ms-win-crt-time-l1-1-0.dll	0x140df4d50	0x1409e1218
+bsearch	api-ms-win-crt-utility-l1-1-0.dll	0x140df4d60	0x1409e11c0
+qsort	api-ms-win-crt-utility-l1-1-0.dll	0x140df4d68	0x1409e11c8
+rand	api-ms-win-crt-utility-l1-1-0.dll	0x140df4d70	0x1409e11d0
+rand_s	api-ms-win-crt-utility-l1-1-0.dll	0x140df4d78	
+srand	api-ms-win-crt-utility-l1-1-0.dll	0x140df4d80	0x1409e11d8
+glBindTexture	OPENGL32.dll	0x140df4d90	
+glBlendFunc	OPENGL32.dll	0x140df4d98	
+glClear	OPENGL32.dll	0x140df4da0	
+glClearColor	OPENGL32.dll	0x140df4da8	
+glColor4f	OPENGL32.dll	0x140df4db0	
+glColorPointer	OPENGL32.dll	0x140df4db8	
+glCopyTexImage2D	OPENGL32.dll	0x140df4dc0	
+glCullFace	OPENGL32.dll	0x140df4dc8	
+glDeleteTextures	OPENGL32.dll	0x140df4dd0	
+glDepthFunc	OPENGL32.dll	0x140df4dd8	
+glDepthMask	OPENGL32.dll	0x140df4de0	
+glDisable	OPENGL32.dll	0x140df4de8	
+glDisableClientState	OPENGL32.dll	0x140df4df0	
+glDrawArrays	OPENGL32.dll	0x140df4df8	
+glDrawElements	OPENGL32.dll	0x140df4e00	
+glEnable	OPENGL32.dll	0x140df4e08	
+glEnableClientState	OPENGL32.dll	0x140df4e10	
+glGenTextures	OPENGL32.dll	0x140df4e18	
+glGetBooleanv	OPENGL32.dll	0x140df4e20	
+glGetError	OPENGL32.dll	0x140df4e28	
+glGetFloatv	OPENGL32.dll	0x140df4e30	
+glGetIntegerv	OPENGL32.dll	0x140df4e38	
+glGetString	OPENGL32.dll	0x140df4e40	
+glGetTexImage	OPENGL32.dll	0x140df4e48	
+glHint	OPENGL32.dll	0x140df4e50	
+glIsEnabled	OPENGL32.dll	0x140df4e58	
+glLineWidth	OPENGL32.dll	0x140df4e60	
+glLoadIdentity	OPENGL32.dll	0x140df4e68	
+glLoadMatrixf	OPENGL32.dll	0x140df4e70	
+glMatrixMode	OPENGL32.dll	0x140df4e78	
+glMultMatrixf	OPENGL32.dll	0x140df4e80	
+glNormalPointer	OPENGL32.dll	0x140df4e88	
+glOrtho	OPENGL32.dll	0x140df4e90	
+glPixelStorei	OPENGL32.dll	0x140df4e98	
+glPopMatrix	OPENGL32.dll	0x140df4ea0	
+glPushMatrix	OPENGL32.dll	0x140df4ea8	
+glReadPixels	OPENGL32.dll	0x140df4eb0	
+glRotatef	OPENGL32.dll	0x140df4eb8	0x1405c4a88
+glScalef	OPENGL32.dll	0x140df4ec0	
+glScissor	OPENGL32.dll	0x140df4ec8	
+glTexCoordPointer	OPENGL32.dll	0x140df4ed0	
+glTexImage2D	OPENGL32.dll	0x140df4ed8	
+glTexParameteri	OPENGL32.dll	0x140df4ee0	
+glTexSubImage2D	OPENGL32.dll	0x140df4ee8	
+glTranslatef	OPENGL32.dll	0x140df4ef0	
+glVertexPointer	OPENGL32.dll	0x140df4ef8	
+glViewport	OPENGL32.dll	0x140df4f00	
+wglGetProcAddress	OPENGL32.dll	0x140df4f08	
+pthread_cond_broadcast	libwinpthread-1.dll	0x140df4f18	0x1409e1808
+pthread_cond_wait	libwinpthread-1.dll	0x140df4f20	0x1409e1800
+pthread_create	libwinpthread-1.dll	0x140df4f28	0x1409e17f8
+pthread_detach	libwinpthread-1.dll	0x140df4f30	0x1409e17f0
+pthread_getspecific	libwinpthread-1.dll	0x140df4f38	0x1409e17e8
+pthread_join	libwinpthread-1.dll	0x140df4f40	0x1409e17e0
+pthread_key_create	libwinpthread-1.dll	0x140df4f48	0x1409e17d8
+pthread_mutex_destroy	libwinpthread-1.dll	0x140df4f50	0x1409e17d0
+pthread_mutex_init	libwinpthread-1.dll	0x140df4f58	0x1409e17c8
+pthread_mutex_lock	libwinpthread-1.dll	0x140df4f60	0x1409e17c0
+pthread_mutex_unlock	libwinpthread-1.dll	0x140df4f68	0x1409e17b8
+pthread_num_processors_np	libwinpthread-1.dll	0x140df4f70	0x1409e17b0
+pthread_once	libwinpthread-1.dll	0x140df4f78	0x1409e17a8
+pthread_setspecific	libwinpthread-1.dll	0x140df4f80	0x1409e17a0
+sched_yield	libwinpthread-1.dll	0x140df4f88	0x1409e1798
+InitSecurityInterfaceA	Secur32.dll	0x140df4f98	0x1409c3ae0
+SHCreateDirectoryExW	SHELL32.dll	0x140df4fa8	
+SHGetFolderPathA	SHELL32.dll	0x140df4fb0	
+SHGetFolderPathW	SHELL32.dll	0x140df4fb8	
+ShellExecuteA	SHELL32.dll	0x140df4fc0	
+ShellExecuteW	SHELL32.dll	0x140df4fc8	
+CloseClipboard	USER32.dll	0x140df4fd8	
+EmptyClipboard	USER32.dll	0x140df4fe0	
+GetClipboardData	USER32.dll	0x140df4fe8	
+GetForegroundWindow	USER32.dll	0x140df4ff0	
+GetSystemMetrics	USER32.dll	0x140df4ff8	
+MessageBoxA	USER32.dll	0x140df5000	
+OpenClipboard	USER32.dll	0x140df5008	
+SetClipboardData	USER32.dll	0x140df5010	
+SetForegroundWindow	USER32.dll	0x140df5018	
+ShowWindow	USER32.dll	0x140df5020	
+timeBeginPeriod	WINMM.dll	0x140df5030	
+timeEndPeriod	WINMM.dll	0x140df5038	
+timeGetTime	WINMM.dll	0x140df5040	
+WSAAsyncSelect	WS2_32.dll	0x140df5050	
+WSACleanup	WS2_32.dll	0x140df5058	
+WSACloseEvent	WS2_32.dll	0x140df5060	
+WSACreateEvent	WS2_32.dll	0x140df5068	
+WSAEnumNetworkEvents	WS2_32.dll	0x140df5070	
+WSAEventSelect	WS2_32.dll	0x140df5078	
+WSAGetLastError	WS2_32.dll	0x140df5080	
+WSAIoctl	WS2_32.dll	0x140df5088	
+WSARecvFrom	WS2_32.dll	0x140df5090	
+WSAResetEvent	WS2_32.dll	0x140df5098	
+WSASendTo	WS2_32.dll	0x140df50a0	
+WSASetEvent	WS2_32.dll	0x140df50a8	
+WSASetLastError	WS2_32.dll	0x140df50b0	
+WSAStartup	WS2_32.dll	0x140df50b8	
+WSAWaitForMultipleEvents	WS2_32.dll	0x140df50c0	
+__WSAFDIsSet	WS2_32.dll	0x140df50c8	0x1409c3ae8
+accept	WS2_32.dll	0x140df50d0	
+bind	WS2_32.dll	0x140df50d8	
+closesocket	WS2_32.dll	0x140df50e0	
+connect	WS2_32.dll	0x140df50e8	
+freeaddrinfo	WS2_32.dll	0x140df50f0	
+getaddrinfo	WS2_32.dll	0x140df50f8	
+gethostname	WS2_32.dll	0x140df5100	
+getpeername	WS2_32.dll	0x140df5108	
+getsockname	WS2_32.dll	0x140df5110	
+getsockopt	WS2_32.dll	0x140df5118	
+htonl	WS2_32.dll	0x140df5120	
+htons	WS2_32.dll	0x140df5128	
+inet_ntop	WS2_32.dll	0x140df5130	
+ioctlsocket	WS2_32.dll	0x140df5138	
+listen	WS2_32.dll	0x140df5140	
+ntohl	WS2_32.dll	0x140df5148	
+ntohs	WS2_32.dll	0x140df5150	
+recv	WS2_32.dll	0x140df5158	
+recvfrom	WS2_32.dll	0x140df5160	
+select	WS2_32.dll	0x140df5168	
+send	WS2_32.dll	0x140df5170	
+sendto	WS2_32.dll	0x140df5178	
+setsockopt	WS2_32.dll	0x140df5180	
+socket	WS2_32.dll	0x140df5188	
+SDL_BuildAudioCVT	SDL2.dll	0x140df5198	0x1409c3ad8
+SDL_CaptureMouse	SDL2.dll	0x140df51a0	0x1409c3ad0
+SDL_CloseAudioDevice	SDL2.dll	0x140df51a8	0x1409c3ac8
+SDL_ConvertAudio	SDL2.dll	0x140df51b0	0x1409c3ac0
+SDL_CreateRGBSurfaceWithFormat	SDL2.dll	0x140df51b8	0x1409c3ab8
+SDL_CreateWindow	SDL2.dll	0x140df51c0	0x1409c3ab0
+SDL_Delay	SDL2.dll	0x140df51c8	0x1409c3aa8
+SDL_DestroyWindow	SDL2.dll	0x140df51d0	0x1409c3aa0
+SDL_FreeSurface	SDL2.dll	0x140df51d8	0x1409c3a98
+SDL_FreeWAV	SDL2.dll	0x140df51e0	0x1409c3a90
+SDL_GL_CreateContext	SDL2.dll	0x140df51e8	0x1409c3a88
+SDL_GL_DeleteContext	SDL2.dll	0x140df51f0	0x1409c3a80
+SDL_GL_GetCurrentWindow	SDL2.dll	0x140df51f8	0x1409c3a78
+SDL_GL_GetDrawableSize	SDL2.dll	0x140df5200	0x1409c3a70
+SDL_GL_SetAttribute	SDL2.dll	0x140df5208	0x1409c3a68
+SDL_GL_SetSwapInterval	SDL2.dll	0x140df5210	0x1409c3a60
+SDL_GL_SwapWindow	SDL2.dll	0x140df5218	0x1409c3a58
+SDL_GetAudioDeviceStatus	SDL2.dll	0x140df5220	0x1409c3a50
+SDL_GetClipboardText	SDL2.dll	0x140df5228	0x1409c3a48
+SDL_GetError	SDL2.dll	0x140df5230	0x1409c3a40
+SDL_GetKeyName	SDL2.dll	0x140df5238	0x1409c3a38
+SDL_GetKeyboardFocus	SDL2.dll	0x140df5240	0x1409c3a30
+SDL_GetKeyboardState	SDL2.dll	0x140df5248	0x1409c3a28
+SDL_GetModState	SDL2.dll	0x140df5250	0x1409c3a20
+SDL_GetMouseState	SDL2.dll	0x140df5258	0x1409c3a18
+SDL_GetScancodeFromKey	SDL2.dll	0x140df5260	0x1409c3a10
+SDL_GetTicks	SDL2.dll	0x140df5268	0x1409c3a08
+SDL_GetWindowFlags	SDL2.dll	0x140df5270	0x1409c3a00
+SDL_GetWindowSize	SDL2.dll	0x140df5278	0x1409c39f8
+SDL_GetWindowWMInfo	SDL2.dll	0x140df5280	0x1409c39f0
+SDL_Init	SDL2.dll	0x140df5288	0x1409c39e8
+SDL_IsScreenKeyboardShown	SDL2.dll	0x140df5290	
+SDL_LoadWAV_RW	SDL2.dll	0x140df5298	0x1409c39e0
+SDL_LockAudioDevice	SDL2.dll	0x140df52a0	0x1409c39d8
+SDL_OpenAudioDevice	SDL2.dll	0x140df52a8	0x1409c39d0
+SDL_PauseAudioDevice	SDL2.dll	0x140df52b0	0x1409c39c8
+SDL_PollEvent	SDL2.dll	0x140df52b8	0x1409c39c0
+SDL_PushEvent	SDL2.dll	0x140df52c0	0x1409c39b8
+SDL_Quit	SDL2.dll	0x140df52c8	0x1409c39b0
+SDL_RWFromFile	SDL2.dll	0x140df52d0	0x1409c39a8
+SDL_RaiseWindow	SDL2.dll	0x140df52d8	0x1409c39a0
+SDL_SaveBMP_RW	SDL2.dll	0x140df52e0	0x1409c3998
+SDL_SetMainReady	SDL2.dll	0x140df52e8	0x1409c3990
+SDL_SetWindowFullscreen	SDL2.dll	0x140df52f0	0x1409c3988
+SDL_SetWindowSize	SDL2.dll	0x140df52f8	0x1409c3980
+SDL_StartTextInput	SDL2.dll	0x140df5300	0x1409c3978
+SDL_StopTextInput	SDL2.dll	0x140df5308	0x1409c3970
+SDL_UnlockAudioDevice	SDL2.dll	0x140df5310	0x1409c3968
+SDL_free	SDL2.dll	0x140df5318	0x1409c3960

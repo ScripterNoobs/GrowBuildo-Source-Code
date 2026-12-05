@@ -1,0 +1,84 @@
+va	size	kind	original_identity	upstream_symbol	hook_impl	evidence	sim_O2	sim_O2_lto	ext_callers
+0x1404aa7d0	1376	static	parse_string	parse_string	gb_cjson_parse_string	only called from cJSON set; normalized disassembly	0.338	0.338	
+0x1404aad30	90	static	buffer_skip_whitespace	buffer_skip_whitespace	gb_cjson_buffer_skip_whitespace	only called from cJSON set; normalized disassembly	1.0	1.0	
+0x1404aadc0	378	static	ensure	ensure	gb_cjson_ensure	only called from cJSON set; normalized disassembly	0.91	1.0	
+0x1404aaf40	574	static	print_string_ptr.part.0	print_string_ptr.part.0	gb_cjson_print_string_ptr	only called from cJSON set; normalized disassembly	1.0	1.0	
+0x1404ab180	189	static	add_item_to_object.constprop.0	add_item_to_object.constprop.0	gb_cjson_add_item_to_object	only called from cJSON set; normalized disassembly	0.561	0.561	
+0x1404ab240	214	static	get_object_item	get_object_item	gb_cjson_get_object_item	only called from cJSON set; normalized disassembly	0.993	0.993	
+0x1404ab320	1836	static	print_value.part.0	print_value.part.0	gb_cjson_print_value	only called from cJSON set; normalized disassembly	0.587	0.647	
+0x1404ac0b0	15	export	cJSON_GetErrorPtr	cJSON_GetErrorPtr	cJSON_GetErrorPtr	PE export name	1.0	1.0	
+0x1404ac0c0	18	export	cJSON_GetStringValue	cJSON_GetStringValue	cJSON_GetStringValue	PE export name	1.0	1.0	
+0x1404ac0e0	55	export	cJSON_Version	cJSON_Version	cJSON_Version	PE export name	1.0	1.0	
+0x1404ac120	238	export	cJSON_InitHooks	cJSON_InitHooks	cJSON_InitHooks	PE export name	0.792	0.792	
+0x1404ac210	109	export	cJSON_Delete	cJSON_Delete	cJSON_Delete	PE export name	0.916	0.916	0x140497700,0x1404a1f80
+0x1404ac280	1272	static	parse_value	parse_value	gb_cjson_parse_value	only called from cJSON set; normalized disassembly	0.812	0.812	
+0x1404ac780	61	export	cJSON_SetNumberHelper	cJSON_SetNumberHelper	cJSON_SetNumberHelper	PE export name	1.0	1.0	
+0x1404ac7c0	594	export	cJSON_ParseWithOpts	cJSON_ParseWithOpts	cJSON_ParseWithOpts	PE export name	0.419	0.412	0x140497700,0x1404a1f80
+0x1404aca20	10	export	cJSON_Parse	cJSON_Parse	cJSON_Parse	PE export name	1.0	1.0	
+0x1404aca30	360	export	cJSON_Print	cJSON_Print	cJSON_Print	PE export name	0.023	0.023	
+0x1404acba0	360	export	cJSON_PrintUnformatted	cJSON_PrintUnformatted	cJSON_PrintUnformatted	PE export name	0.023	0.023	
+0x1404acd10	195	export	cJSON_PrintBuffered	cJSON_PrintBuffered	cJSON_PrintBuffered	PE export name	1.0	1.0	
+0x1404acde0	103	export	cJSON_PrintPreallocated	cJSON_PrintPreallocated	cJSON_PrintPreallocated	PE export name	1.0	1.0	
+0x1404ace50	35	export	cJSON_GetArraySize	cJSON_GetArraySize	cJSON_GetArraySize	PE export name	1.0	1.0	
+0x1404ace80	51	export	cJSON_GetArrayItem	cJSON_GetArrayItem	cJSON_GetArrayItem	PE export name	1.0	1.0	
+0x1404acec0	149	lto-clone	get_object_item(o,s,false) body of cJSON_GetObjectItem	cJSON_GetObjectItem	cJSON_GetObjectItem	call structure (export 0x1404acf60 = jmp here), tolower loop	0.641	0.641	0x140497700,0x1404a1f80
+0x1404acf60	5	export	cJSON_GetObjectItem	cJSON_GetObjectItem	cJSON_GetObjectItem	PE export name	0.667	0.667	
+0x1404acf70	100	export	cJSON_GetObjectItemCaseSensitive	cJSON_GetObjectItemCaseSensitive	cJSON_GetObjectItemCaseSensitive	PE export name	0.05	0.05	
+0x1404acfe0	23	export	cJSON_HasObjectItem	cJSON_HasObjectItem	cJSON_HasObjectItem	PE export name	0.933	0.933	
+0x1404ad000	61	export	cJSON_AddItemToArray	cJSON_AddItemToArray	cJSON_AddItemToArray	PE export name	1.0	1.0	
+0x1404ad040	204	export	cJSON_AddItemToObject	cJSON_AddItemToObject	cJSON_AddItemToObject	PE export name	0.0	0.0	
+0x1404ad110	169	export	cJSON_AddItemToObjectCS	cJSON_AddItemToObjectCS	cJSON_AddItemToObjectCS	PE export name	0.978	0.978	
+0x1404ad1c0	186	export	cJSON_AddItemReferenceToArray	cJSON_AddItemReferenceToArray	cJSON_AddItemReferenceToArray	PE export name	0.958	0.958	
+0x1404ad280	310	export	cJSON_AddItemReferenceToObject	cJSON_AddItemReferenceToObject	cJSON_AddItemReferenceToObject	PE export name	0.381	0.381	
+0x1404ad3c0	133	export	cJSON_AddNullToObject	cJSON_AddNullToObject	cJSON_AddNullToObject	PE export name	0.525	0.525	
+0x1404ad450	133	export	cJSON_AddTrueToObject	cJSON_AddTrueToObject	cJSON_AddTrueToObject	PE export name	0.525	0.525	
+0x1404ad4e0	133	export	cJSON_AddFalseToObject	cJSON_AddFalseToObject	cJSON_AddFalseToObject	PE export name	0.525	0.525	
+0x1404ad570	142	export	cJSON_AddBoolToObject	cJSON_AddBoolToObject	cJSON_AddBoolToObject	PE export name	0.574	0.574	
+0x1404ad600	206	export	cJSON_AddNumberToObject	cJSON_AddNumberToObject	cJSON_AddNumberToObject	PE export name	0.442	0.442	
+0x1404ad6d0	145	export	cJSON_CreateNumber	cJSON_CreateNumber	cJSON_CreateNumber	PE export name	1.0	1.0	
+0x1404ad770	208	export	cJSON_AddStringToObject	cJSON_AddStringToObject	cJSON_AddStringToObject	PE export name	0.877	0.877	
+0x1404ad840	148	export	cJSON_CreateString	cJSON_CreateString	cJSON_CreateString	PE export name	1.0	1.0	
+0x1404ad8e0	208	export	cJSON_AddRawToObject	cJSON_AddRawToObject	cJSON_AddRawToObject	PE export name	0.877	0.877	
+0x1404ad9b0	148	export	cJSON_CreateRaw	cJSON_CreateRaw	cJSON_CreateRaw	PE export name	1.0	1.0	
+0x1404ada50	133	export	cJSON_AddObjectToObject	cJSON_AddObjectToObject	cJSON_AddObjectToObject	PE export name	0.525	0.525	
+0x1404adae0	133	export	cJSON_AddArrayToObject	cJSON_AddArrayToObject	cJSON_AddArrayToObject	PE export name	0.525	0.525	
+0x1404adb70	83	export	cJSON_DetachItemViaPointer	cJSON_DetachItemViaPointer	cJSON_DetachItemViaPointer	PE export name	0.731	0.731	
+0x1404adbd0	115	export	cJSON_DetachItemFromArray	cJSON_DetachItemFromArray	cJSON_DetachItemFromArray	PE export name	0.692	0.692	
+0x1404adc50	119	export	cJSON_DeleteItemFromArray	cJSON_DeleteItemFromArray	cJSON_DeleteItemFromArray	PE export name	0.617	0.617	
+0x1404adcd0	88	export	cJSON_DetachItemFromObject	cJSON_DetachItemFromObject	cJSON_DetachItemFromObject	PE export name	0.746	0.746	
+0x1404add30	158	export	cJSON_DetachItemFromObjectCaseSensitive	cJSON_DetachItemFromObjectCaseSensitive	cJSON_DetachItemFromObjectCaseSensitive	PE export name	0.234	0.234	
+0x1404addd0	108	export	cJSON_DeleteItemFromObject	cJSON_DeleteItemFromObject	cJSON_DeleteItemFromObject	PE export name	0.783	0.783	
+0x1404ade40	166	export	cJSON_DeleteItemFromObjectCaseSensitive	cJSON_DeleteItemFromObjectCaseSensitive	cJSON_DeleteItemFromObjectCaseSensitive	PE export name	0.147	0.147	
+0x1404adef0	154	export	cJSON_InsertItemInArray	cJSON_InsertItemInArray	cJSON_InsertItemInArray	PE export name	0.8	0.8	
+0x1404adf90	134	export	cJSON_ReplaceItemViaPointer	cJSON_ReplaceItemViaPointer	cJSON_ReplaceItemViaPointer	PE export name	0.78	0.78	
+0x1404ae020	158	export	cJSON_ReplaceItemInArray	cJSON_ReplaceItemInArray	cJSON_ReplaceItemInArray	PE export name	0.389	0.389	
+0x1404ae0c0	278	export	cJSON_ReplaceItemInObject	cJSON_ReplaceItemInObject	cJSON_ReplaceItemInObject	PE export name	0.161	0.161	
+0x1404ae1e0	310	export	cJSON_ReplaceItemInObjectCaseSensitive	cJSON_ReplaceItemInObjectCaseSensitive	cJSON_ReplaceItemInObjectCaseSensitive	PE export name	0.137	0.137	
+0x1404ae320	51	export	cJSON_CreateNull	cJSON_CreateNull	cJSON_CreateNull	PE export name	1.0	1.0	
+0x1404ae360	51	export	cJSON_CreateTrue	cJSON_CreateTrue	cJSON_CreateTrue	PE export name	1.0	1.0	
+0x1404ae3a0	51	export	cJSON_CreateFalse	cJSON_CreateFalse	cJSON_CreateFalse	PE export name	1.0	1.0	
+0x1404ae3e0	62	export	cJSON_CreateBool	cJSON_CreateBool	cJSON_CreateBool	PE export name	1.0	1.0	
+0x1404ae420	60	export	cJSON_CreateStringReference	cJSON_CreateStringReference	cJSON_CreateStringReference	PE export name	1.0	1.0	
+0x1404ae460	60	export	cJSON_CreateObjectReference	cJSON_CreateObjectReference	cJSON_CreateObjectReference	PE export name	1.0	1.0	
+0x1404ae4a0	60	export	cJSON_CreateArrayReference	cJSON_CreateArrayReference	cJSON_CreateArrayReference	PE export name	1.0	1.0	
+0x1404ae4e0	51	export	cJSON_CreateArray	cJSON_CreateArray	cJSON_CreateArray	PE export name	1.0	1.0	
+0x1404ae520	51	export	cJSON_CreateObject	cJSON_CreateObject	cJSON_CreateObject	PE export name	1.0	1.0	
+0x1404ae560	276	export	cJSON_CreateIntArray	cJSON_CreateIntArray	cJSON_CreateIntArray	PE export name	0.861	0.939	
+0x1404ae680	348	export	cJSON_CreateFloatArray	cJSON_CreateFloatArray	cJSON_CreateFloatArray	PE export name	0.946	0.946	
+0x1404ae7e0	332	export	cJSON_CreateDoubleArray	cJSON_CreateDoubleArray	cJSON_CreateDoubleArray	PE export name	0.945	0.945	
+0x1404ae930	333	export	cJSON_CreateStringArray	cJSON_CreateStringArray	cJSON_CreateStringArray	PE export name	0.941	0.941	
+0x1404aea80	394	export	cJSON_Duplicate	cJSON_Duplicate	cJSON_Duplicate	PE export name	0.955	0.955	
+0x1404aec10	369	export	cJSON_Minify	cJSON_Minify	cJSON_Minify	PE export name	0.472	0.472	
+0x1404aed90	19	export	cJSON_IsInvalid	cJSON_IsInvalid	cJSON_IsInvalid	PE export name	1.0	1.0	
+0x1404aedb0	19	export	cJSON_IsFalse	cJSON_IsFalse	cJSON_IsFalse	PE export name	1.0	1.0	
+0x1404aedd0	19	export	cJSON_IsTrue	cJSON_IsTrue	cJSON_IsTrue	PE export name	1.0	1.0	
+0x1404aedf0	19	export	cJSON_IsBool	cJSON_IsBool	cJSON_IsBool	PE export name	1.0	1.0	
+0x1404aee10	19	export	cJSON_IsNull	cJSON_IsNull	cJSON_IsNull	PE export name	1.0	1.0	
+0x1404aee30	19	export	cJSON_IsNumber	cJSON_IsNumber	cJSON_IsNumber	PE export name	1.0	1.0	
+0x1404aee50	19	export	cJSON_IsString	cJSON_IsString	cJSON_IsString	PE export name	1.0	1.0	
+0x1404aee70	19	export	cJSON_IsArray	cJSON_IsArray	cJSON_IsArray	PE export name	1.0	1.0	
+0x1404aee90	19	export	cJSON_IsObject	cJSON_IsObject	cJSON_IsObject	PE export name	1.0	1.0	
+0x1404aeeb0	19	export	cJSON_IsRaw	cJSON_IsRaw	cJSON_IsRaw	PE export name	1.0	1.0	
+0x1404aeed0	526	export	cJSON_Compare	cJSON_Compare	cJSON_Compare	PE export name	0.978	0.978	
+0x1404af0e0	7	export	cJSON_malloc	cJSON_malloc	cJSON_malloc	PE export name	1.0	1.0	
+0x1404af0f0	7	export	cJSON_free	cJSON_free	cJSON_free	PE export name	1.0	1.0	

@@ -1,0 +1,358 @@
+va	size	upstream_symbol	evidence	swap_status	hook_impl
+0x14097f2c0	35	getS	manual (asm + call sites)	hooked-entry	getS
+0x14097f2f0	6	pairscont	auto:fz0.85	unreachable	
+0x14097f300	26	dofilecont	auto:fz0.96	unreachable	
+0x14097f320	65	finishpcall	auto:fz0.96	unreachable	
+0x14097f370	169	lua_settop (idx=1 clone; func+2 slots)	manual (asm + call sites)	unreachable	
+0x14097f420	832	lua_gc	manual (asm + call sites)	unreachable	
+0x14097f760	112	getF	auto:fz1.00	unreachable	
+0x14097fd40	121	index2value	auto:cg0.99	hooked-entry	index2value
+0x14097fdc0	131	lua_checkstack	manual (asm + call sites)	hooked-entry	lua_checkstack
+0x14097fe50	23	lua_gettop	manual (asm + call sites)	hooked-entry	gb_lua::gettop64
+0x14097fe70	193	lua_settop	auto:cg0.75	hooked-entry	lua_settop
+0x14097ff40	62	lua_settop (idx=-2 clone)	manual (asm + call sites)	hooked-entry	gb_lua::settop_m2
+0x14097ff80	301	lua_rotate	auto:cg0.97	unreachable	
+0x1409800b0	162	lua_pushvalue	manual (asm + call sites)	hooked-entry	lua_pushvalue
+0x140980160	170	lua_type	manual (asm + call sites)	hooked-entry	lua_type
+0x140980210	36	lua_isinteger (idx=3 clone)	manual (asm + call sites)	hooked-entry	gb_lua::isinteger_3
+0x140980240	314	lua_tonumberx (isnum=NULL clone)	manual (asm + call sites)	hooked-entry	gb_lua::tonumberx_null
+0x140980380	458	lua_tointegerx (isnum=NULL clone)	manual (asm + call sites)	hooked-entry	gb_lua::tointegerx_null
+0x140980550	157	lua_toboolean	manual (asm + call sites)	hooked-entry	lua_toboolean
+0x1409805f0	301	lua_tolstring	auto:cg0.99	hooked-entry	lua_tolstring
+0x140980720	132	lua_tolstring (idx=-2 clone)	manual (asm + call sites)	hooked-entry	gb_lua::tolstring_m2
+0x1409807b0	253	lua_tolstring (len=NULL clone)	manual (asm + call sites)	hooked-entry	gb_lua::tolstring_nolen
+0x1409808b0	221	lua_topointer	auto:cg0.99	unreachable	
+0x140980990	17	lua_pushnil	manual (asm + call sites)	hooked-entry	lua_pushnil
+0x1409809b0	21	lua_pushinteger	manual (asm + call sites)	hooked-entry	lua_pushinteger
+0x1409809d0	93	lua_pushlstring	manual (asm + call sites)	hooked-entry	lua_pushlstring
+0x140980a30	98	lua_pushstring	manual (asm + call sites)	hooked-entry	lua_pushstring
+0x140980aa0	68	lua_pushfstring	auto:cg0.95	unreachable	
+0x140980af0	179	errfile (isra clone in reference build)	auto:str-exact	unreachable	
+0x140980bb0	292	lua_getglobal	manual (asm + call sites)	hooked-entry	lua_getglobal
+0x140980ce0	203	lua_geti (constprop clone in reference build)	auto:cg0.86	unreachable	
+0x140980db0	253	lua_rawget	manual (asm + call sites)	hooked-entry	lua_rawget
+0x140980eb0	221	lua_rawgeti	manual (asm + call sites)	hooked-entry	lua_rawgeti
+0x140980f90	195	lua_createtable (narr=0 clone)	manual (asm + call sites)	hooked-entry	gb_lua::createtable_0
+0x140981060	253	lua_getmetatable	manual (asm + call sites)	hooked-entry	lua_getmetatable
+0x140981160	356	auxsetstr	manual (asm + call sites)	hooked-entry	auxsetstr
+0x1409812d0	340	lua_setfield (idx=-2 clone)	manual (asm + call sites)	hooked-entry	gb_lua::setfield_m2
+0x140981430	263	lua_seti	auto:cg0.66	unreachable	
+0x140981540	263	lua_seti (constprop clone in reference build)	auto:cg0.62	unreachable	
+0x140981650	301	lua_rawseti	manual (asm + call sites)	hooked-entry	lua_rawseti
+0x140981780	296	lua_setmetatable (isra clone in reference build)	auto:cg0.99	unreachable	
+0x1409818b0	983	f_call	manual (asm + call sites)	hooked-entry	f_call
+0x140981c90	3603	lua_load	manual (asm + call sites)	hooked-entry	lua_load
+0x140982ab0	1007	luaL_loadfilex	auto:cg0.76	unreachable	
+0x140982ea0	47	lua_error	manual (asm + call sites)	hooked-entry	lua_error
+0x140982ed0	217	resizebox	auto:str-exact	unreachable	
+0x140982fb0	149	boxgc	auto:table:__gc	hooked-cfunction	boxgc
+0x140983050	458	lua_next	auto:str-exact	hooked-entry	lua_next
+0x140983220	367	findfield	manual (asm + call sites)	unreachable	
+0x140983390	217	luaL_pushresult	auto:cg0.99	unreachable	
+0x140983470	213	luaL_error	auto:cg0.95	hooked-entry	luaL_error
+0x140983550	964	pushglobalfuncname	manual (asm + call sites)	unreachable	
+0x140983920	203	luaL_argerror	manual (asm + call sites)	unreachable	
+0x1409839f0	224	luaL_typeerror	manual (asm + call sites)	hooked-entry	luaL_typeerror
+0x140983ad0	485	luaB_warn	auto:table:warn	hooked-cfunction	luaB_warn
+0x140983cc0	236	luaB_rawlen	auto:table:rawlen	hooked-cfunction	luaB_rawlen
+0x140983db0	272	luaB_next	auto:table:next	hooked-cfunction	luaB_next
+0x140983ec0	549	luaB_loadfile	auto:table:loadfile	hooked-cfunction	luaB_loadfile
+0x1409840f0	693	luaB_load	auto:table:load	hooked-cfunction	luaB_load
+0x1409843b0	745	luaB_dofile	auto:table:dofile	hooked-cfunction	luaB_dofile
+0x1409846a0	986	luaB_xpcall	auto:table:xpcall	hooked-cfunction	luaB_xpcall
+0x140984a80	462	luaL_optinteger (constprop clone in reference build)	auto:cg0.68	unreachable	
+0x140984c50	272	luaB_getmetatable	auto:table:getmetatable	hooked-cfunction	luaB_getmetatable
+0x140984d60	260	luaB_rawequal	auto:table:rawequal	hooked-cfunction	luaB_rawequal
+0x140984e70	322	luaB_rawget	auto:table:rawget	hooked-cfunction	luaB_rawget
+0x140984fc0	404	luaB_rawset	auto:table:rawset	hooked-cfunction	luaB_rawset
+0x140985160	159	luaB_type	auto:table:type	hooked-cfunction	luaB_type
+0x140985200	711	luaB_pairs	auto:table:pairs	hooked-cfunction	luaB_pairs
+0x1409854d0	529	ipairsaux	manual (asm + call sites)	unreachable	
+0x1409856f0	150	luaB_ipairs	auto:table:ipairs	hooked-cfunction	luaB_ipairs
+0x140985790	677	luaB_select	auto:table:select	hooked-cfunction	luaB_select
+0x140985a40	922	luaB_pcall	auto:table:pcall	hooked-cfunction	luaB_pcall
+0x140985de0	508	luaB_setmetatable	auto:table:setmetatable	hooked-cfunction	luaB_setmetatable
+0x140985fe0	532	generic_reader	auto:fz0.77	unreachable	
+0x140986200	378	luaL_checknumber	auto:cg0.73	unreachable	
+0x140986380	234	luaL_checknumber (constprop clone in reference build)	auto:cg0.79	unreachable	
+0x140986470	605	luaL_checkinteger	auto:cg0.91	unreachable	
+0x1409866d0	836	luaB_collectgarbage	auto:table:collectgarbage	hooked-cfunction	luaB_collectgarbage
+0x140986a20	469	luaL_checkinteger (constprop clone in reference build)	auto:cg0.77	unreachable	
+0x140986c00	601	luaB_tonumber	auto:table:tonumber	hooked-cfunction	luaB_tonumber
+0x140986e60	520	luaB_error	auto:table:error	hooked-cfunction	luaB_error
+0x140987070	173	luaB_assert	auto:table:assert	hooked-cfunction	luaB_assert
+0x140987120	464	luaL_ref (t=REGISTRY clone)	manual (asm + call sites)	hooked-entry	gb_lua::ref_registry
+0x1409872f0	116	luaL_unref (t=REGISTRY clone)	manual (asm + call sites)	hooked-entry	gb_lua::unref_registry
+0x140987370	733	luaL_len (constprop clone in reference build)	auto:str-exact	unreachable	
+0x140987650	981	luaL_tolstring	auto:str-exact	unreachable	
+0x140987a30	277	luaB_print	auto:table:print	hooked-cfunction	luaB_print
+0x140987b50	101	luaB_tostring	auto:table:tostring	hooked-cfunction	luaB_tostring
+0x140987bc0	207	luaL_setfuncs (nup=0 clone)	manual (asm + call sites)	hooked-entry	gb_lua::setfuncs_0
+0x140987c90	230	luaopen_base	auto:str-exact	hooked-entry	luaopen_base
+0x140987d80	1083	luaL_requiref (glb=1 clone)	manual (asm + call sites)	hooked-entry	gb_lua::requiref_glb
+0x1409881c0	892	prepbuffsize (part clone in reference build)	auto:cg0.68	unreachable	
+0x140988540	250	luaL_addvalue	auto:cg0.99	unreachable	
+0x140988640	1891	luaL_traceback (level=1 clone)	manual (asm + call sites)	hooked-entry	gb_lua::traceback_1
+0x140988db0	32	luaL_prepbuffsize	manual (asm + call sites)	unreachable	
+0x14098c7c0	681	?	unidentified; probable luaG_getfuncline; callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x14098ca70	694	basicgetobjname	auto:str-exact	unreachable	
+0x14098cd30	375	dumpSize	auto:cg0.99	unreachable	
+0x14098ceb0	263	reallymarkobject	auto:cg0.99	unreachable	
+0x14098cfc0	1072	traverseephemeron	auto:cg0.99	unreachable	
+0x14098d3f0	192	clearbykeys	auto:cg1.00	unreachable	
+0x14098d4b0	364	clearbyvalues	auto:cg1.00	unreachable	
+0x14098d620	302	correctgraylist	auto:cg0.98	unreachable	
+0x14098d750	562	getobjname	auto:str-exact	unreachable	
+0x14098d990	330	math_deg	auto:table:deg	hooked-cfunction	math_deg
+0x14098dae0	330	math_rad	auto:table:rad	hooked-cfunction	math_rad
+0x14098dc30	351	math_abs	auto:table:abs	hooked-cfunction	math_abs
+0x14098dd90	282	math_sin	auto:table:sin	hooked-cfunction	math_sin
+0x14098deb0	290	math_cos	auto:table:cos	hooked-cfunction	math_cos
+0x14098dfe0	282	math_tan	auto:table:tan	hooked-cfunction	math_tan
+0x14098e100	266	math_asin	auto:table:asin	hooked-cfunction	math_asin
+0x14098e210	266	math_acos	auto:table:acos	hooked-cfunction	math_acos
+0x14098e320	458	math_atan	auto:table:atan	hooked-cfunction	math_atan
+0x14098e4f0	483	math_toint	auto:table:tointeger	hooked-cfunction	math_toint
+0x14098e6e0	553	math_ult	auto:table:ult	hooked-cfunction	math_ult
+0x14098e910	623	math_fmod	auto:table:fmod	hooked-cfunction	math_fmod
+0x14098eb80	302	math_sqrt	auto:table:sqrt	hooked-cfunction	math_sqrt
+0x14098ecb0	685	math_log	auto:table:log	hooked-cfunction	math_log
+0x14098ef60	266	math_exp	auto:table:exp	hooked-cfunction	math_exp
+0x14098f070	309	math_min	auto:table:min	hooked-cfunction	math_min
+0x14098f1b0	309	math_max	auto:table:max	hooked-cfunction	math_max
+0x14098f2f0	172	math_type	auto:table:type	hooked-cfunction	math_type
+0x14098f3a0	799	math_random	auto:table:random	hooked-cfunction	math_random
+0x14098f6c0	1288	math_randomseed	auto:table:randomseed	hooked-cfunction	math_randomseed
+0x14098fbd0	5020	lua_getinfo (isra clone in reference build)	auto:str-exact	unreachable	
+0x140990f70	302	varinfo	auto:str-exact	unreachable	
+0x1409910a0	421	luaG_addinfo	auto:str-exact	unreachable	
+0x140991250	33	?	unidentified; probable luaM_free_; callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x140991280	3255	dumpFunction	auto:cg1.00	unreachable	
+0x140991f40	93	luaC_barrier_	auto:cg0.98	unreachable	
+0x140991fa0	148	luaF_closeupval	auto:fz0.98	unreachable	
+0x140992040	722	sweeplist	manual (asm + call sites)	unreachable	
+0x140992320	165	sweep2old	auto:cg0.99	unreachable	
+0x1409923d0	193	sweepgen (isra clone in reference build)	auto:cg0.99	unreachable	
+0x1409924a0	176	luaC_barrierback_	auto:cg0.97	hooked-entry	luaC_barrierback_
+0x140992550	500	luaC_checkfinalizer	auto:cg0.98	unreachable	
+0x140992750	233	enterinc	auto:cg0.96	unreachable	
+0x140992840	158	luaM_malloc_	auto:cg0.99	hooked-entry	luaM_malloc_
+0x1409928e0	443	luaD_errerr	auto:cg0.99	hooked-entry	luaD_errerr
+0x140992aa0	954	?	unidentified; probable luaD_callnoyield/ccall clone; callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x140992e60	1054	GCTM	manual (asm + call sites)	unreachable	
+0x140993280	524	luaC_freeallobjects	auto:fz0.98	unreachable	
+0x140993490	1577	singlestep	auto:cg0.91	unreachable	
+0x140993ac0	645	luaC_fullgc	auto:cg1.00	unreachable	
+0x140993d50	132	luaM_realloc_	auto:cg0.98	unreachable	
+0x140993de0	617	luaD_reallocstack	auto:cg0.99	unreachable	
+0x140994050	296	luaD_shrinkstack	auto:cg0.99	hooked-entry	luaD_shrinkstack
+0x140994180	2697	propagatemark	auto:cg0.87	unreachable	
+0x140994c10	1533	atomic	auto:cg0.99	unreachable	
+0x140995210	2027	luaC_step	auto:cg0.59	hooked-entry	luaC_step
+0x140995a00	566	luaD_precall	manual (asm + call sites)	hooked-entry	luaD_precall
+0x140995c40	900	luaF_close	manual (asm + call sites)	hooked-entry	luaF_close
+0x140995fd0	432	luaD_throw	auto:cg0.78	hooked-entry	luaD_throw
+0x140996180	240	luaG_errormsg	manual (asm + call sites)	unreachable	
+0x140996270	816	luaG_runerror	auto:cg1.00	hooked-entry	luaG_runerror
+0x1409965a0	63	luaG_typeerror	auto:str-exact	unreachable	
+0x1409965e0	39	luaG_forerror	auto:str-exact	unreachable	
+0x140996610	151	luaD_growstack	auto:str-exact	hooked-entry	luaD_growstack
+0x1409966b0	163	?	unidentified; probable call helper (stack check + luaE_extendCI); callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x140996760	284	finishgencycle	auto:cg0.73	unreachable	
+0x140996880	383	entergen	auto:cg0.99	unreachable	
+0x140996a00	388	luaD_hook	auto:cg0.99	unreachable	
+0x140996b90	208	rethook	auto:cg1.00	unreachable	
+0x140996c60	438	?	unidentified; probable luaD_pretailcall; callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x140996e20	822	luaF_close (status=CLOSEKTOP clone)	manual (asm + call sites)	hooked-entry	gb_lua::close_ktop
+0x140997160	619	luaD_poscall	auto:cg0.98	hooked-entry	luaD_poscall
+0x1409973d0	282	precallC	auto:cg0.91	unreachable	
+0x1409974f0	402	math_floor	auto:table:floor	hooked-cfunction	math_floor
+0x140997690	402	math_ceil	auto:table:ceil	hooked-cfunction	math_ceil
+0x140997830	546	math_modf	auto:table:modf	hooked-cfunction	math_modf
+0x140997a60	684	tryfuncTM	auto:str-exact	unreachable	
+0x140997d10	476	luaF_newtbcupval	manual (asm + call sites)	unreachable	
+0x140997ef0	1376	luaG_traceexec	manual (asm + call sites)	unreachable	
+0x140998450	763	unroll	auto:fz0.83	hooked-entry	unroll
+0x140998750	286	luaM_growaux_	auto:str-exact	unreachable	
+0x140998870	101	luaF_newproto	auto:cg0.98	unreachable	
+0x1409988e0	1291	luaopen_math	auto:str-exact	hooked-entry	luaopen_math
+0x140998df0	1473	luaO_rawarith	auto:str-exact	unreachable	
+0x1409993c0	771	l_str2dloc	auto:cg0.97	unreachable	
+0x1409996d0	393	registerlocalvar	auto:cg0.98	unreachable	
+0x140999860	179	adjustlocalvars	auto:cg0.98	unreachable	
+0x140999920	161	adjustlocalvars (constprop clone in reference build)	auto:cg0.98	unreachable	
+0x1409999d0	430	newlabelentry	auto:str-exact	unreachable	
+0x140999b80	190	adjust_assign (isra clone in reference build)	auto:cg0.99	unreachable	
+0x140999c40	168	writer	auto:fz0.80	unreachable	
+0x140999cf0	785	str_rep	auto:table:rep	hooked-cfunction	str_rep
+0x14099a010	661	str_byte	auto:table:byte	hooked-cfunction	str_byte
+0x14099a2b0	920	str_dump	auto:table:dump	hooked-cfunction	str_dump
+0x14099a650	964	luaO_str2num	auto:str-exact	hooked-entry	luaO_str2num
+0x14099aa20	785	str_sub	auto:table:sub	hooked-cfunction	str_sub
+0x14099ad40	901	str_char	auto:table:char	hooked-cfunction	str_char
+0x14099b0d0	214	luaE_extendCI	manual (asm + call sites)	unreachable	
+0x14099b1b0	392	close_state	manual (asm + call sites)	hooked-entry	close_state
+0x14099b340	17	luaE_checkcstack.part	manual (asm + call sites)	hooked-entry	gb_lua::cstack_overflow
+0x14099b360	955	arith (isra clone in reference build)	auto:cg0.59	unreachable	
+0x14099b720	28	arith_add	auto:table:__add	hooked-cfunction	arith_add
+0x14099b740	31	arith_sub	auto:table:__sub	hooked-cfunction	arith_sub
+0x14099b760	31	arith_mul	auto:table:__mul	hooked-cfunction	arith_mul
+0x14099b780	31	arith_mod	auto:table:__mod	hooked-cfunction	arith_mod
+0x14099b7a0	31	arith_pow	auto:table:__pow	hooked-cfunction	arith_pow
+0x14099b7c0	31	arith_div	auto:table:__div	hooked-cfunction	arith_div
+0x14099b7e0	31	arith_idiv	auto:table:__idiv	hooked-cfunction	arith_idiv
+0x14099b800	31	arith_unm	auto:table:__unm	hooked-cfunction	arith_unm
+0x14099b820	523	luaS_resize	auto:cg1.00	unreachable	
+0x14099ba30	98	growstrtab	auto:cg0.96	unreachable	
+0x14099baa0	853	luaS_newlstr	auto:str-exact	hooked-entry	luaS_newlstr
+0x14099be00	174	luaO_tostring	auto:str-exact	unreachable	
+0x14099beb0	190	str_len	auto:table:len	hooked-cfunction	str_len
+0x14099bf70	92	pushstr	auto:cg0.98	unreachable	
+0x14099bfd0	3513	luaO_pushvfstring	auto:str-exact	unreachable	
+0x14099cd90	34	luaO_pushfstring	auto:cg0.89	unreachable	
+0x14099cdc0	144	error_expected	auto:str-exact	unreachable	
+0x14099ce50	81	checknext	auto:cg0.96	unreachable	
+0x14099ceb0	115	str_checkname	auto:cg0.97	unreachable	
+0x14099cf30	107	errorlimit	auto:str-exact	unreachable	
+0x14099cfa0	418	new_localvar	auto:cg0.99	unreachable	
+0x14099d150	866	singlevaraux	auto:str-exact	unreachable	
+0x14099d4c0	236	singlevar	auto:cg0.99	unreachable	
+0x14099d5b0	329	check_match	auto:str-exact	unreachable	
+0x14099d700	186	check_readonly	manual (asm + call sites)	unreachable	
+0x14099d7c0	724	createlabel	auto:str-exact	unreachable	
+0x14099daa0	165	luaS_new	auto:cg0.99	hooked-entry	luaS_new
+0x14099db50	451	str_reverse	auto:table:reverse	hooked-cfunction	str_reverse
+0x14099dd20	457	str_lower	auto:table:lower	hooked-cfunction	str_lower
+0x14099def0	457	str_upper	auto:table:upper	hooked-cfunction	str_upper
+0x14099e0c0	406	?	unidentified; probable internshrstr clone; callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x14099e260	850	leaveblock	auto:cg0.97	unreachable	
+0x14099e5c0	963	close_func	auto:cg0.99	unreachable	
+0x14099e990	6728	statement	auto:cg0.56	unreachable	
+0x1409a03e0	1327	body	auto:str-exact	unreachable	
+0x1409a0910	5616	subexpr	manual (asm + call sites)	unreachable	
+0x1409a1f00	902	recfield	auto:cg0.75	unreachable	
+0x1409a2290	1248	constructor	manual (asm + call sites)	unreachable	
+0x1409a2770	161	explist	auto:cg0.78	unreachable	
+0x1409a2820	480	funcargs	auto:str-exact	unreachable	
+0x1409a2a00	1186	suffixedexp	auto:str-exact	unreachable	
+0x1409a2eb0	790	restassign	manual (asm + call sites)	unreachable	
+0x1409a31d0	201	block	auto:cg0.99	unreachable	
+0x1409a32a0	974	test_then_block	auto:cg0.68	unreachable	
+0x1409a3670	374	?	unidentified; probable internshrstr clone; callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x1409a37f0	2425	lua_newstate	manual (asm + call sites)	hooked-entry	lua_newstate
+0x1409a4170	204	classend	auto:str-exact	unreachable	
+0x1409a4240	406	match_class	auto:cg0.91	unreachable	
+0x1409a43e0	614	matchbracketclass	auto:fz0.96	unreachable	
+0x1409a4680	190	utf8_decode	manual (asm + call sites)	unreachable	
+0x1409a4740	1147	getoption	auto:str-exact	unreachable	
+0x1409a4bc0	1808	match (part clone in reference build)	auto:str-exact	unreachable	
+0x1409a52d0	1186	push_captures	auto:str-exact	unreachable	
+0x1409a5780	236	gmatch_aux	auto:cg0.66	unreachable	
+0x1409a5870	879	str_find_aux	manual (asm + call sites)	unreachable	
+0x1409a5be0	10	str_find	auto:table:find	hooked-cfunction	str_find
+0x1409a5bf0	7	str_match	auto:table:match	hooked-cfunction	str_match
+0x1409a5c00	753	gmatch	auto:table:gmatch	hooked-cfunction	gmatch
+0x1409a5f00	348	packint	auto:cg0.98	unreachable	
+0x1409a6060	321	?	unidentified; probable lua_call in sort_comp; callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x1409a61b0	546	mainpositionTV (isra clone in reference build)	auto:cg0.99	unreachable	
+0x1409a63e0	743	lua_number2strx (constprop clone in reference build)	auto:str-exact	unreachable	
+0x1409a66d0	198	checkformat	auto:str-exact	unreachable	
+0x1409a67a0	300	getdetails	auto:str-exact	unreachable	
+0x1409a68d0	2090	str_packsize	auto:table:packsize	hooked-cfunction	str_packsize
+0x1409a7100	2800	str_unpack	auto:table:unpack	hooked-cfunction	str_unpack
+0x1409a7bf0	2089	str_pack	auto:table:pack	hooked-cfunction	str_pack
+0x1409a8420	297	iter_auxlax	manual (asm + call sites)	unreachable	
+0x1409a8550	449	iter_auxstrict	manual (asm + call sites)	unreachable	
+0x1409a8720	2800	str_format	manual (asm + call sites)	hooked-cfunction	str_format
+0x1409a9210	44	luaopen_table	manual (asm + call sites)	hooked-entry	luaopen_table
+0x1409a9240	252	luaopen_string	auto:str-exact	hooked-entry	luaopen_string
+0x1409a9340	784	utflen	auto:table:len	hooked-cfunction	utflen
+0x1409a9650	1178	codepoint	auto:table:codepoint	hooked-cfunction	codepoint
+0x1409a9af0	718	byteoffset	auto:table:offset	hooked-cfunction	byteoffset
+0x1409a9dc0	399	tunpack	auto:table:unpack	hooked-cfunction	tunpack
+0x1409a9f50	298	checktab	manual (asm + call sites)	unreachable	
+0x1409aa080	265	tinsert	auto:table:insert	hooked-cfunction	tinsert
+0x1409aa190	809	tmove	auto:table:move	hooked-cfunction	tmove
+0x1409aa4c0	1350	tconcat	auto:table:concat	hooked-cfunction	tconcat
+0x1409aaa10	366	iter_codes	auto:table:codes	hooked-cfunction	iter_codes
+0x1409aab80	657	luaopen_utf8	auto:str-exact	hooked-entry	luaopen_utf8
+0x1409aae20	62	luaH_realasize	manual (asm + call sites)	unreachable	
+0x1409aae60	303	getgeneric	auto:cg0.98	unreachable	
+0x1409aaf90	95	luaH_new	auto:cg0.82	unreachable	
+0x1409aaff0	184	luaH_getint	auto:cg0.96	hooked-entry	luaH_getint
+0x1409ab0b0	88	luaH_getshortstr	manual (asm + call sites)	unreachable	
+0x1409ab110	338	luaH_get	auto:cg0.79	hooked-entry	luaH_get
+0x1409ab270	1025	luaH_resize	auto:str-exact	unreachable	
+0x1409ab680	2482	luaH_newkey	auto:str-exact	hooked-entry	luaH_newkey
+0x1409ac040	743	luaH_getn	auto:cg0.97	hooked-entry	luaH_getn
+0x1409ac330	105	luaT_gettm	auto:cg0.93	unreachable	
+0x1409ac3a0	169	luaT_gettmbyobj (isra clone in reference build)	auto:cg0.97	unreachable	
+0x1409ac450	135	luaT_objtypename	auto:str-exact	unreachable	
+0x1409ac4e0	482	luaT_callTMres	manual (asm + call sites)	unreachable	
+0x1409ac6d0	647	luaT_trybinTM	auto:str-exact	unreachable	
+0x1409ac960	415	luaT_callorderTM	auto:str-exact	unreachable	
+0x1409acb00	44	error	auto:str-exact	unreachable	
+0x1409acb30	178	loadUnsigned (constprop clone in reference build)	auto:fz0.99	unreachable	
+0x1409acbf0	171	loadBlock	auto:cg0.99	unreachable	
+0x1409acca0	528	loadStringN	auto:cg1.00	unreachable	
+0x1409aceb0	81	loadByte	manual (asm + call sites)	unreachable	
+0x1409acf10	1932	loadFunction	manual (asm + call sites)	unreachable	
+0x1409ad6a0	38	fchecksize (part clone in reference build)	auto:str-exact	unreachable	
+0x1409ad6d0	397	luaV_tointeger	auto:fz1.00	unreachable	
+0x1409ad860	170	luaV_tonumber_	auto:fz0.99	unreachable	
+0x1409ad910	937	utfchar	auto:table:char	hooked-cfunction	utfchar
+0x1409adcc0	589	luaV_finishget	auto:str-exact	unreachable	
+0x1409adf10	3510	str_gsub	auto:table:gsub	hooked-cfunction	str_gsub
+0x1409aecd0	993	luaV_finishset	auto:str-exact	unreachable	
+0x1409af0c0	729	tremove	auto:table:remove	hooked-cfunction	tremove
+0x1409af3a0	553	tpack	auto:table:pack	hooked-cfunction	tpack
+0x1409af5d0	841	luaV_lessthan (l_strcmp inlined)	manual (asm + call sites)	unreachable	
+0x1409af920	2297	auxsort	manual (asm + call sites)	unreachable	
+0x1409b0220	443	sort	auto:table:sort	hooked-cfunction	sort
+0x1409b0400	339	luaV_objlen	auto:str-exact	unreachable	
+0x1409b0560	77	luaV_idiv/luaV_mod (zero-divisor branch)	manual (asm + call sites)	unreachable	
+0x1409b05b0	1054	luaV_equalobj	auto:cg0.81	unreachable	
+0x1409b09d0	1962	luaV_concat (part clone in reference build)	auto:str-exact	unreachable	
+0x1409b1180	18432	luaV_execute	manual (asm + call sites)	hooked-entry	luaV_execute
+0x1409b5980	79	luaZ_fill	auto:cg0.98	unreachable	
+0x1409b59d0	137	removevalues	auto:fz0.97	unreachable	
+0x1409b5a60	574	luaK_code	auto:str-exact	unreachable	
+0x1409b5ca0	177	luaK_nil	auto:cg0.98	unreachable	
+0x1409b5d60	396	?	unidentified; probable lcode helper; callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x1409b5ef0	562	addk	auto:str-exact	unreachable	
+0x1409b6130	826	luaK_dischargevars	manual (asm + call sites)	unreachable	
+0x1409b6470	892	discharge2reg	auto:cg0.74	unreachable	
+0x1409b67f0	106	?	unidentified; probable freereg; callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x1409b6860	200	?	unidentified; probable lcode helper; callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x1409b6930	763	constfolding	manual (asm + call sites)	unreachable	
+0x1409b6c30	478	luaK_fixline	auto:str-exact	unreachable	
+0x1409b6e10	498	luaK_exp2K (part clone in reference build)	auto:cg0.71	unreachable	
+0x1409b7010	238	lexerror	auto:str-exact	unreachable	
+0x1409b7100	334	save	auto:cg0.99	unreachable	
+0x1409b7250	14	luaX_syntaxerror	auto:cg0.89	unreachable	
+0x1409b7260	139	luaK_concat	auto:cg0.94	unreachable	
+0x1409b72f0	280	patchlistaux (constprop clone in reference build)	auto:cg0.98	unreachable	
+0x1409b7410	619	patchlistaux	auto:cg0.99	unreachable	
+0x1409b7680	541	exp2reg	auto:cg0.98	unreachable	
+0x1409b78a0	17	luaK_checkstack (part,isra clone in reference build)	auto:str-exact	unreachable	
+0x1409b78c0	73	luaK_reserveregs	manual (asm + call sites)	unreachable	
+0x1409b7910	141	luaK_setreturns (isra clone in reference build)	auto:cg0.99	unreachable	
+0x1409b79a0	227	luaK_exp2nextreg	manual (asm + call sites)	unreachable	
+0x1409b7a90	178	luaK_exp2anyreg	manual (asm + call sites)	unreachable	
+0x1409b7b50	736	luaK_storevar	auto:cg0.78	unreachable	
+0x1409b7e30	428	luaK_indexed	auto:cg1.00	unreachable	
+0x1409b7fe0	669	finishbinexpval	manual (asm + call sites)	unreachable	
+0x1409b8280	254	codearith	auto:fz0.99	unreachable	
+0x1409b8380	405	jumponcond	auto:cg0.82	unreachable	
+0x1409b8520	184	luaK_goiftrue	auto:cg0.97	unreachable	
+0x1409b85e0	304	luaX_newstring	auto:cg0.83	unreachable	
+0x1409b8710	787	luaX_newstring (constprop clone in reference build)	auto:cg0.82	unreachable	
+0x1409b8a30	196	inclinenumber	auto:str-exact	unreachable	
+0x1409b8b00	764	read_numeral	auto:str-exact	unreachable	
+0x1409b8e00	417	skip_sep	auto:cg0.51	unreachable	
+0x1409b8fb0	775	read_long_string	auto:str-exact	unreachable	
+0x1409b92c0	119	readhexaesc	manual (asm + call sites)	unreachable	
+0x1409b9340	83	?	unidentified; probable check_next1 (next(ls); return 1); callers in-region only, no data refs (lua-SWAP.md 3)	unreachable	
+0x1409bb480	97	esccheck (error part)	manual (asm + call sites)	unreachable	
+0x1409bb4f0	3506	llex	manual (asm + call sites)	unreachable	
+0x1409bc2b0	75	luaX_next	manual (asm + call sites)	unreachable	

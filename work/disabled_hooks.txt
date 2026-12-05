@@ -1,0 +1,29 @@
+# Hooks listed here (one VA per line, 0x-prefixed, "#" comments) stay compiled and linked
+# but are neither trampolined nor patched.  tools/bisect_hooks.py appends culprits here.
+# wave 0 (batches 0-23): access violation 0xC0000005 on every scenario (smoke-test exit 3221225477) when enabled alone; translation looks equivalent, root cause not found
+0x140077e20
+# wave 2 (batches 48-71): crash 0xC0000005 in about/legal/options/client-lua scenarios; each fails alone (bisect); 0x14010b830 translation re-checked against asm, looks equivalent, root cause not found
+0x1400f8280  # bisect 2026-12-03 04:51: fails verify-about-input,verify-client-lua,verify-options-input,capture-about,capture-about-scroll,capture-legal,capture-legal-privacy,capture-legal-scroll,capture-legal-first-run,capture-options,capture-options-personal,capture-options-scroll
+0x1400fb6b0  # bisect 2026-12-03 04:51: fails verify-about-input,verify-client-lua,verify-options-input,capture-about,capture-about-scroll,capture-legal,capture-legal-privacy,capture-legal-scroll,capture-legal-first-run,capture-options,capture-options-personal,capture-options-scroll
+0x14010b830  # bisect 2026-12-03 04:51: fails verify-about-input,verify-client-lua,verify-options-input,capture-about,capture-about-scroll,capture-legal,capture-legal-privacy,capture-legal-scroll,capture-legal-first-run,capture-options,capture-options-personal,capture-options-scroll
+# wave 3 (batches 72-95): network connect/enet/set-bux scenarios fail; all three in src/gt/ui/gt-0077.cpp
+0x1401549b0  # bisect 2026-12-03 05:41: fails verify-connect-network,verify-connect-server,verify-enet-reconnect-input,verify-set-bux
+0x140157e70  # bisect 2026-12-03 05:41: fails verify-connect-network,verify-connect-server,verify-enet-reconnect-input,verify-set-bux
+0x140158960  # bisect 2026-12-03 05:41: fails verify-connect-network,verify-connect-server,verify-enet-reconnect-input,verify-set-bux
+# wave 4 (batches 96-119): world-select validation scenarios fail; src/gt/ui/gt-0107.cpp WorldSelectLayoutCheck
+0x140197540  # bisect 2026-12-03 06:19: fails validate-world-select,verify-world-select-input
+# wave 5 (batches 120-143): shutdown AV (0xC0000005) after first variant save in 77 scenarios; ui/gt-0204 InvokeMf0, proton/unknown_pr-0195 CloseFocusedKeyboardIfOwned
+0x1402c22e0  # bisect 2026-12-03 09:16: fails smoke-test,validate-menu,verify-client-lua,verify-hud-layout
+0x1402c2320  # bisect 2026-12-03 09:16: fails smoke-test,validate-menu,verify-client-lua,verify-hud-layout
+# wave 5 (batches 120-143): fail verify-command-callbacks-input/verify-maw-weather-input/verify-world-ui-input
+0x140240ba0  # bisect 2026-12-03 09:31: fails verify-command-callbacks-input,verify-maw-weather-input,verify-world-ui-input
+0x14024bb00  # bisect 2026-12-03 09:31: fails verify-command-callbacks-input,verify-maw-weather-input,verify-world-ui-input
+0x1402b5330  # wave 8 (pr-0200): bisect 2026-12-03 12:40: fails verify-world-select-input
+0x1402b6b50  # wave 8 (pr-0202): bisect 2026-12-03 12:40: fails verify-world-select-input
+0x140303340  # wave 9 (gt-0219): AV, bisect 2026-12-03 13:36: fails verify-notifications-input
+0x140305610  # wave 9 (gt-0220): AV, bisect 2026-12-03 13:36: fails verify-notifications-input
+# wave 10 (batches 240-263): AV (0xC0000005) early in verify-lua-store; ui/NativeStoreMenu_gt-0256.cpp
+0x1403995d0  # wave 10 (gt-0256): AV, bisect 2026-12-03 15:19: fails verify-lua-store
+# wave 13 (batches 336-383): framebuffer capture mismatch in all capture-* scenarios + connect timeouts
+0x1405d4c60  # wave 13: bisect 2026-12-04 13:46: fails verify-connect-network,verify-connect-set-url,capture-menu,capture-menu-seed3,capture-about,capture-about-scroll,capture-legal,capture-legal-privacy,capture-legal-scroll,capture-legal-first-run,capture-options,capture-options-personal,capture-options-scroll,capture-connect,capture-pause,capture-avatar-visuals
+0x140603830  # bisect 2026-12-04 16:47: fails verify-about-input,verify-command-callbacks-input,verify-inventory-input,verify-legal-flow,verify-legal-input,verify-options-input,verify-world-select-input

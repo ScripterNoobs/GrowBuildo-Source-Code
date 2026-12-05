@@ -1,0 +1,14 @@
+name	va	evidence
+__cxa_end_catch	0x140af2340	alphabetical slot between __cxa_current_exception_type and __cxa_free_dependent_exception; bytes equal eh_catch.o except inline cold branch
+__cxa_get_exception_ptr	0x140af2450	exact 5-byte body 488b41f8c3 in alphabetical slot
+__cxa_get_globals	0x140af2460	lea rcx,[emutls control]; jmp __emutls_get_address; alphabetical slot
+__cxa_get_globals_fast	0x140af2470	same shape as __cxa_get_globals; next alphabetical slot
+__cxa_guard_abort	0x140af2480	prefix equal to guard.o:__cxa_guard_abort (cold branch inline)
+__cxa_rethrow	0x140af2710	prefix equal to eh_throw.o:__cxa_rethrow (cold branch inline)
+__gxx_personality_seh0	0x140af2940	report_toolchain.md (6458 xdata handlers) and alphabetical slot
+_ZTVN10__cxxabiv119__pointer_type_infoE	0x140d10f20	lua swap: vptr of original typeinfo P11lua_longjmp @0x140cdaf28 is 0x140d10f30 (=vtable+16); slot1=typeinfo N10__cxxabiv119__pointer_type_infoE, slot4=__is_pointer_p 0x140a297c0
+__mingw_sprintf	0x1409d5860	lua swap: same shape as libmingwex mingw_sprintf.o (__mingw_pformat(0x4000,buf,0,fmt,va); buf[n]=0); called by original lua tostringbuff (LUA_USE_C89 l_sprintf)
+__mingw_strtod	0x1409d2140	lua swap: same shape as libmingwex strtodnrp.o (__strtodg with fpi, switch on k&7); called once by original lua l_str2d
+ldexp	0x1409d9fc0	lua swap: same shape as libmingwex ldexp.o (finite/zero check, fscale); called by original lua lua_strx2number (LUA_USE_C89)
+sincos	0x1409e16d0	stb_vorbis swap: *s=sin(x) (import 0x1409e1568), *c=cos(x) (import 0x1409e14e8) - same body as mingw-w64 sincos (ucrt sin/cos wrapper); called by original stb_vorbis init_blocksize 0x1403106c0 (compute_twiddle_factors)
+vsnprintf	0x1409e0f80	curl swap: libucrt ucrt_vsnprintf.o (__stdio_common_vsprintf(*__local_stdio_printf_options()|_CRT_INTERNAL_PRINTF_STANDARD_SNPRINTF_BEHAVIOR, buf, n, fmt, NULL, ap); options 0x1409e10c0); called by original curl curlx_win32_snprintf 0x140b119d0

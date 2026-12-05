@@ -1,0 +1,3236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="docs">
+      <UniqueIdentifier>{687BF672-9126-5F4D-874C-8F7B62C5E8C4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{6233EA22-776E-5DB7-849D-E84B625DFC83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\gb">
+      <UniqueIdentifier>{ECD8B634-47FE-5780-9D0B-52AD4E1F8E32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\gt">
+      <UniqueIdentifier>{DF0D4709-43C7-524C-A38D-F8B1D14ED687}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{347A09B6-D2FB-56A8-9BCD-602E0F58EBB0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt">
+      <UniqueIdentifier>{780DDFEB-174D-582E-AFB1-DD7269A99CA8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\adventure">
+      <UniqueIdentifier>{1CDC7CB7-D47C-5D38-A6BD-9B81E2830FCD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\app">
+      <UniqueIdentifier>{D82B48CB-0C73-5ABE-B202-E21E134EF753}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\audio">
+      <UniqueIdentifier>{A41D97B0-50E8-5C32-986A-AFF798D9292D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\avatar">
+      <UniqueIdentifier>{1F01927B-F142-5876-A6BB-B179E8BFDABC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\chat">
+      <UniqueIdentifier>{8915DDEA-2A52-5CD8-AE67-446C71FE5CAE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\dialogs">
+      <UniqueIdentifier>{79110891-8D6B-530D-9D31-5EB940FB4FF7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\enet">
+      <UniqueIdentifier>{556CBFC1-E5AB-5CD1-9361-DFBA32CC3C72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\inventory">
+      <UniqueIdentifier>{8E15F6C3-4BE0-542B-B389-025E5A92691C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\items">
+      <UniqueIdentifier>{ADB25E8E-9D5A-505C-8859-A79723752F84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\login">
+      <UniqueIdentifier>{FD2B73E7-0128-5F43-BF58-0A34008AC786}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\lua_bridge">
+      <UniqueIdentifier>{272C3970-1D02-5B18-9302-3B4AA8E4F37F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\math">
+      <UniqueIdentifier>{E782C5E4-6B91-59EF-9302-23FFF593F0EE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\options">
+      <UniqueIdentifier>{D0F68D82-6D73-5D9C-8091-795855CA723C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\pilot">
+      <UniqueIdentifier>{C7BF6E83-1BA8-589D-AA40-8CEE5D9BE836}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\platform">
+      <UniqueIdentifier>{070BD374-D2BD-564B-8426-CEE4B08A86AC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\selftest">
+      <UniqueIdentifier>{11C25781-A076-56C6-9391-8253E931E597}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\store">
+      <UniqueIdentifier>{DD8F5B78-070D-59C3-B83C-45DD5886BCDF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\testharness">
+      <UniqueIdentifier>{41D27A6F-51BF-5BA6-865C-2FC12B1D680D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\ui">
+      <UniqueIdentifier>{F81229B5-ABD6-5657-81E0-684A36FED416}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\verify">
+      <UniqueIdentifier>{12A3789A-9070-5FBC-BA09-70B5079908D4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\gt\world">
+      <UniqueIdentifier>{05942A74-D426-5457-828D-2DE6FCD32920}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\include_pending">
+      <UniqueIdentifier>{E013ABE9-5290-5D41-A007-98B1689020D9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\proton">
+      <UniqueIdentifier>{2C70DA68-60A7-5784-8DEF-81A0A07C0570}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\proton\Ad">
+      <UniqueIdentifier>{918F410A-983F-5CE3-8385-18151E2F38CF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\proton\Entity">
+      <UniqueIdentifier>{63693A94-DA07-547C-B3C4-CEC938A6F70A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\proton\GUI">
+      <UniqueIdentifier>{3DA7A947-C336-5DA4-9D7C-785A4B99C823}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\proton\Manager">
+      <UniqueIdentifier>{46001937-842E-530D-BBB9-1EC858A0840A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\proton\Network">
+      <UniqueIdentifier>{BD160D4D-FACA-57FC-851D-2F0DE69F4FE1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\proton\Renderer">
+      <UniqueIdentifier>{B72763C0-1B11-5271-BECA-39673540C2C1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\proton\util">
+      <UniqueIdentifier>{9BB829C8-5108-5E0B-A2A6-DC7AA3B35993}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\proton\win">
+      <UniqueIdentifier>{C491F46A-D62F-5B75-B1DB-832CB12CD632}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\thirdparty_glue">
+      <UniqueIdentifier>{7C18A38E-C617-5A68-B01E-F9EA7229F2A5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\thirdparty_glue\curl_upstream">
+      <UniqueIdentifier>{A0FCF509-AB06-5316-9225-75A2B6B30707}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="third_party">
+      <UniqueIdentifier>{6296A3DF-F29F-5A40-AF22-8E1AACBFF65C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tools">
+      <UniqueIdentifier>{65CB5BEC-05FD-5519-A971-D8BB43EDECF9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="work">
+      <UniqueIdentifier>{ABADBFE2-01F0-5BC0-B30A-9780DD73C513}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\gt\adventure\gt-0284.cpp">
+      <Filter>src\gt\adventure</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\adventure\gt-0481.cpp">
+      <Filter>src\gt\adventure</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\adventure\gt-0485.cpp">
+      <Filter>src\gt\adventure</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\adventure\gt-0508.cpp">
+      <Filter>src\gt\adventure</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\adventure\gt-0523.cpp">
+      <Filter>src\gt\adventure</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0009.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0019.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0020.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0021.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0032.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0038.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0039.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0041.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0295.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0299.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0302.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\app\gt-0338.cpp">
+      <Filter>src\gt\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0120.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0173.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0227.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0228.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0240.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0241.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0268.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0473.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0474.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0478.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\audio\gt-0558.cpp">
+      <Filter>src\gt\audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0049.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0050.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0051.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0113.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0125.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0125b.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0126.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0130.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0132.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0133.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0147.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0148.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0149.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0153.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0178.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0179.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0188.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0189.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0198.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0243.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0244.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0245.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0246.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0248.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0249.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0250.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0254.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0269.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0270.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0271.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0285.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0289.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0290.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0291.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0314.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0333.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0334.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0415.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0437.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0438.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0454.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0456.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0469.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0470.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0477.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0479.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0480.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0482.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0483.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0484.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0501.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0503.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0504.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0507.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0522.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0528.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\gt-0559.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\avatar\NativeAvatarRenderFrame_gt-0247.cpp">
+      <Filter>src\gt\avatar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\chat\gt-0076.cpp">
+      <Filter>src\gt\chat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\chat\gt-0124.cpp">
+      <Filter>src\gt\chat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\chat\gt-0128.cpp">
+      <Filter>src\gt\chat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\chat\gt-0229.cpp">
+      <Filter>src\gt\chat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\chat\gt-0292.cpp">
+      <Filter>src\gt\chat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\chat\gt-0323.cpp">
+      <Filter>src\gt\chat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\chat\gt-0346.cpp">
+      <Filter>src\gt\chat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\chat\gt-0457.cpp">
+      <Filter>src\gt\chat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\chat\gt-0494.cpp">
+      <Filter>src\gt\chat</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\ClientLuaDialogRenderComponent_gt-0351.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\ClientLuaDialogRenderComponent_gt-0352.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0197.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0201.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0262.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0263.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0327.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0350.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0354.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0355.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0356.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0357.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0419.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0421.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0422.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0423.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0424.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0425.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\dialogs\gt-0453.cpp">
+      <Filter>src\gt\dialogs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0006.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0036.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0037.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0067.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0073.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0080.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0081.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0082.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0083.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0084.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0085.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0090.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0121.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0180.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0185.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0187.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0255.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0255_selftests.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0360.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0414.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\enet\gt-0547.cpp">
+      <Filter>src\gt\enet</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0017.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0086.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0087.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0208.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0209.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0209b.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0212.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0213.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0259-store.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0259.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0260.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0261.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0273.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0318.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0412.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0437.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0438.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0455.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\gt-0548.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\NativeStoreMenu_gt-0257.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\inventory\NativeStoreMenu_gt-0257_ui.cpp">
+      <Filter>src\gt\inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\items\gt-0069.cpp">
+      <Filter>src\gt\items</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\login\gt-0072.cpp">
+      <Filter>src\gt\login</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\login\gt-0091.cpp">
+      <Filter>src\gt\login</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0316.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0319.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0337.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0344.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0347.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0348.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0399.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0407.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0411.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0416.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0426.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0427.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0429.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0430.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0431.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0434.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0435.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0436.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0437.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0439.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0440.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0441.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0442.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0451.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0452.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0525.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0527.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0529.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0530.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0531.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0534.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0536.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0537.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0538.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0539.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0540.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0541.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0542.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0543.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0544.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0545.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0546.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\lua_bridge\gt-0560.cpp">
+      <Filter>src\gt\lua_bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\math\gt-0550.cpp">
+      <Filter>src\gt\math</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\gt-0001.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\gt-0026.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\gt-0027.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\gt-0029.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\gt-0030.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\gt-0031.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\gt-0034.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\gt-0035.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\gt-0224.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\gt-0272.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\options\NativeOptionsMenu_gt-0231.cpp">
+      <Filter>src\gt\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\pilot\pilot.cpp">
+      <Filter>src\gt\pilot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\platform\gt-0047.cpp">
+      <Filter>src\gt\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\platform\gt-0048.cpp">
+      <Filter>src\gt\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\platform\gt-0074.cpp">
+      <Filter>src\gt\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\platform\gt-0078.cpp">
+      <Filter>src\gt\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\platform\gt-0226.cpp">
+      <Filter>src\gt\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\selftest\gt-0010.cpp">
+      <Filter>src\gt\selftest</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\gt-0296.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\gt-0297.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\gt-0307.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\gt-0308.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\gt-0413.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\gt-0524.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\gt-0525.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\gt-0526.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\gt-0527.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\gt-0549.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\store\VerifyCustomStoreNative_gt-0306.cpp">
+      <Filter>src\gt\store</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0007.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0011.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0013.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0015.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0023.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0239.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0242.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0264.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0265.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0266.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0267-fishing.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0267-geiger.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0267.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0283.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0286.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0287.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0293.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0298.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0300.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0301.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0303.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0304.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0325.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0326.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0328.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0329.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0330.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0331.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0332.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0335.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0336.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0339.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0340.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0341.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0345.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0397.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0398.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0400.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0402.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0403.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0405.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0408.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0409.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0418.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0420.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0428.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0429.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0432.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0526.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0535.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0552.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0553.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0554.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\gt-0557.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\VerifyClientLuaHUDNative_gt-0324.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\testharness\VerifyClientLuaNativeDialog_gt-0358.cpp">
+      <Filter>src\gt\testharness</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0003.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0004.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0022.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0024.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0025.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0033.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0045.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0046.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0054.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0056.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0059.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0060.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0062.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0065.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0068.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0075.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0077.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0088.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0089.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0092.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0093.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0094.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0096.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0097.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0107.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0122.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0191.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0192.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0194.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0196.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0199.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0203.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0204.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0205.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0206.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0207.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0210.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0211.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0219.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0220.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0258.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0274.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0274b.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0274c.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0274d.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0274e.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0288.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0309.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0310.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0321.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0322.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0343.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0349.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0353.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0387.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\gt-0410.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\KeyBindings_gt-0230.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\NativeStoreMenu_gt-0256.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\NativeTouchControls_gt-0214.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\NativeWorldUI_gt-0215.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\NativeWorldUI_gt-0217.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\NativeWorldUI_gt-0218.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\Notification_gt-0221.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\ui\SetCheckBoxChecked_gt-0384.cpp">
+      <Filter>src\gt\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\verify\gt-0012.cpp">
+      <Filter>src\gt\verify</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\verify\gt-0018.cpp">
+      <Filter>src\gt\verify</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0005.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0008.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0014.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0016.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0028.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0040.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0042.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0043.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0044.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0053.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0070.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0071.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0079.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0099.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0101.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0103.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0105.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0108.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0109.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0110.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0111.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0112.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0114.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0115.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0116.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0117.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0118.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0119.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0123.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0127.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0129.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0130.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0131.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0134.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0140.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0142.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0145.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0152.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0154.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0155.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0157.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0159.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0161.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0165.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0176.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0181.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0186.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0233.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0236.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0237.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0238.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0274.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0276-misc.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0277.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0282.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0305.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0311.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0312.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0315.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0317.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0320.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0342.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0367.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0369.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0374.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0376.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0378.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0385.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0401.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0404.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0406.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0417.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0425.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0433.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0443.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0444.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0445.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0446.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0447.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0448.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0449.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0458.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0459.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0460.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0461.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0462.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0463.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0464.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0465.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0465b.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0466.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0467.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0468.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0471.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0472.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0475.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0476.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0486.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0487.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0488.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0489.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0490.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0491.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0492.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0493.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0495.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0496.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0497.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0498.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0499.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0500-eh.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0500.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0502.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0505.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0506.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0509.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0510.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0511.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0512.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0513.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0514.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0515.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0516.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0517.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0518.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0519.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0520.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0521.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0532.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0533.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0555.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0556.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\gt-0560.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeBackgroundFamilyHost_gt-0279.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeBackgroundFamilyHost_gt-0280.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWinterBackground_gt-0275.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldBackgroundSpecific_gt-0276.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldBackgroundSpecific_gt-0278.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldParticles_gt-0251.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldParticlesCore_gt-0251.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldParticlesLambdas_gt-0253.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldParticlesManagers_gt-0252.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0130.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0135.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0136.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0137.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0138.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0139.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0141.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0143.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0144.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0146.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0150.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0151.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0163.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0167.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0171.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0175.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0177.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0182.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0183.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0184.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0190.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0232.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0234.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\NativeWorldViewLambdas_gt-0235.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\gt\world\WorldRendererForceBackground_gt-0281.cpp">
+      <Filter>src\gt\world</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\AboutMenu_pr-0058.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Ad\AdProviderFlurry_pr-0394.cpp">
+      <Filter>src\proton\Ad</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Ad\AdProviderFlurry_pr-0396.cpp">
+      <Filter>src\proton\Ad</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\AudioManager_pr-0222.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\BaseApp_pr-0359.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\BaseApp_pr-0361.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Console_pr-0364.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\ArcadeInputComponent_pr-0383.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\Button2DComponent_pr-0382.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\Button2DComponent_pr-0383.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\Entity_gt-0379.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\Entity_pr-0380.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\EntityComponents_pr-0388.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\EntityComponents_pr-0392.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\EntityUtils_pr-0380.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\EntityUtils_pr-0381.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\EntityUtils_pr-0382.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\EntityUtils_pr-0383.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\EntityUtils_pr-0386.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\FilterComponent_pr-0389.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\FilterInputComponent_pr-0389.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\FocusInputComponent_pr-0389.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\FocusRenderComponent_pr-0389.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\FocusUpdateComponent_pr-0389.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\InputTextRenderComponent_pr-0396.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\InterpolateComponent_pr-0389.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\LogDisplayComponent_pr-0389.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\LogDisplayComponent_pr-0390.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\OverlayRenderComponent_pr-0389.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\ScrollComponents_pr-0391.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\SliderComponent_pr-0393.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\TextBoxRenderComponent_pr-0394.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\TextBoxRenderComponent_pr-0396.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\TextComponents_pr-0395.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\TextRenderComponent_pr-0396.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\TouchDragComponent_pr-0394.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\TouchHandlerArcadeComponent_pr-0394.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\TouchHandlerComponent_pr-0394.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\TouchHandlerComponents_pr-0393.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\TyperComponent_pr-0393.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\TyperUnderline_pr-0394.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Entity\UnderlineRenderComponent_pr-0393.cpp">
+      <Filter>src\proton\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\FileManager_pr-0364.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\GUI\RTFont_pr-0363.cpp">
+      <Filter>src\proton\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Manager\Console_pr-0365.cpp">
+      <Filter>src\proton\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Manager\GameTimer_pr-0365.cpp">
+      <Filter>src\proton\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Manager\MessageManager_pr-0365.cpp">
+      <Filter>src\proton\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Manager\ResourceManager_pr-0365.cpp">
+      <Filter>src\proton\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Manager\VariantDB_pr-0365.cpp">
+      <Filter>src\proton\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Manager\VariantDB_pr-0366.cpp">
+      <Filter>src\proton\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Network\NetHTTP_pr-0370.cpp">
+      <Filter>src\proton\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Network\NetSocket_pr-0370.cpp">
+      <Filter>src\proton\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\RenderBatcher_gt-0372.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\RenderBatcher_pr-0377.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Renderer\ShaderPipeline_pr-0366.cpp">
+      <Filter>src\proton\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Renderer\ShaderPipeline_pr-0375.cpp">
+      <Filter>src\proton\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Renderer\SoftSurface_pr-0366.cpp">
+      <Filter>src\proton\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Renderer\SoftSurface_pr-0370.cpp">
+      <Filter>src\proton\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Renderer\Surface_pr-0365.cpp">
+      <Filter>src\proton\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Renderer\Surface_pr-0366.cpp">
+      <Filter>src\proton\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Renderer\SurfaceAnim_pr-0370.cpp">
+      <Filter>src\proton\Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\SoftSurface_pr-0371.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\Surface_pr-0364.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\SurfaceAnim_gt-0372.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0002.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0052.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0055.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0057.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0061.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0063.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0064.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0066.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0095.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0098.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0100.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0102.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0104.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0106.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0156.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0158.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0160.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0162.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0164.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0166.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0168.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0169.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0170.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0172.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0174.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0193.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0195.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0200.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0202.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0216.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0223.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0225.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0363.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0364.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0366.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0368.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0373.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0377.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0393.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0394.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\unknown_pr-0396.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\util\GLESUtils_pr-0363.cpp">
+      <Filter>src\proton\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\util\RenderUtils_pr-0362.cpp">
+      <Filter>src\proton\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\util\Variant_pr-0396.cpp">
+      <Filter>src\proton\util</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\VariantDB_pr-0364.cpp">
+      <Filter>src\proton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\proton\win\WinUtils_pr-0393.cpp">
+      <Filter>src\proton\win</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\cjson_growbuildo.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\cjson_hooks.cpp">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\cjson_upstream.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_growbuildo.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_hooks.cpp">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\altsvc.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\api.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\bufq.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\bufref.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cf-h1-proxy.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cf-haproxy.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cf-https-connect.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cf-ip-happy.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cf-recvbuf.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cf-setup.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cf-socket.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cfilters.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\conncache.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\connect.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\content_encoding.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cookie.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\creds.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cshutdn.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_addrinfo.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_fnmatch.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_fopen.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_get_line.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_gethostname.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_memrchr.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_range.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_sasl.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_share.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_sspi.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_threads.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curl_trc.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__base64.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__basename.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__dynbuf.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__inet_ntop.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__inet_pton.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__nonblock.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__snprintf.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__strcopy.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__strdup.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__strerr.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__strparse.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__timediff.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__timeval.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__version_win32.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__wait.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__warnless.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__win32-fopen.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\curlx__winapi.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cw-out.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\cw-pause.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\dict.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\dynhds.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\easy.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\escape.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\file.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\fileinfo.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\formdata.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\ftp.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\ftplistparser.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\getenv.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\getinfo.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\gopher.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\hash.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\headers.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\hmac.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\hsts.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\http.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\http1.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\http_aws_sigv4.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\http_chunks.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\http_digest.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\http_negotiate.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\http_proxy.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\idn.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\if2ip.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\imap.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\llist.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\md5.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\mime.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\mprintf.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\mqtt.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\multi.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\multi_ev.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\multi_ntfy.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\netrc.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\parsedate.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\peer.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\pingpong.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\pop3.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\progress.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\protocol.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\proxy.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\ptrarray.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\rand.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\ratelimit.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\request.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\rtsp.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\select.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\sendf.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\setopt.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\sha256.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\slist.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\smtp.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\socks.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\socks_sspi.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\splay.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\strcase.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\strequal.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\strerror.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\telnet.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\tftp.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\thrdpool.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\thrdqueue.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\transfer.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\u8_strset.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\uint-bset.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\uint-spbset.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\uint-table.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\url.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\urlapi.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vauth__cleartext.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vauth__cram.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vauth__digest.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vauth__digest_sspi.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vauth__krb5_sspi.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vauth__oauth2.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vauth__spnego_sspi.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vauth__vauth.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vdns__asyn-base.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vdns__asyn-thrdd.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vdns__cf-dns.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vdns__dnscache.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vdns__doh.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vdns__hostip.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vquic__vquic.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vtls__hostcheck.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vtls__keylog.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vtls__schannel.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vtls__schannel_verify.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vtls__vtls.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vtls__vtls_config.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vtls__vtls_scache.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\vtls__x509asn1.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream\ws.c">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\curl_upstream.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\enet_growbuildo.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\enet_hooks.cpp">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\enet_upstream.cpp">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\lua_growbuildo.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\lua_upstream.cpp">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\stb_vorbis_growbuildo.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\stb_vorbis_hooks.cpp">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\stb_vorbis_upstream.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\zlib_growbuildo.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\zlib_hooks.cpp">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\zlib_upstream.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\zlib_upstream_inffast.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+    <ClCompile Include="src\thirdparty_glue\zlib_upstream_inftrees.c">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\include_pending\batch_290_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_291_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_292_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_294_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_296_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_297_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_298_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_299_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_300_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_301_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_302_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_303_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_304_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_305_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_306_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_307_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_309_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_310_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_311_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_313_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_314_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_315_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_316_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_317_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_319_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_320_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_321_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_322_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_323_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_324_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_325_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_326_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_327_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_328_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_329_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_330_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_331_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_332_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_333_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_334_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_335_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_336_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_337_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_338_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_339_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_340_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_341_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_342_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_343_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_344_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_345_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_346_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_347_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_348_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_349_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_350_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_351_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_352_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_353_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_354_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_355_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_356_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_359_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_360_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_361_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_362_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_363_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_364_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_365_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_366_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_367_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_368_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_369_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_370_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_371_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_372_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_373_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_374_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_375_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_376_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_377_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_378_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_379_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_380_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_381_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_382_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_383_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_384_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_385_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_386_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_387_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_388_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_389_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_390_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_391_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_392_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_393_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_394_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_395_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_396_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_397_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_398_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_399_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_400_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_401_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_402_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_403_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_404_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_405_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_406_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_407_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_408_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_409_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_410_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_411_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_412_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_413_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_414_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_415_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_416_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_417_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_418_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_419_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_420_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_421_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_422_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_423_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_424_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_425_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_426_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_427_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_428_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_429_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_430_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_431_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_432_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_433_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_434_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_435_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_436_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_437_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_438_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_439_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_440_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_441_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_442_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_443_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_444_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_445_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_446_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_447_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_448_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_451_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_452_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_453_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_454_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_455_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_456_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_457_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_458_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_459_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_460_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_462_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_463_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_464_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_465_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_466_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_473_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_476_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_483_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_484_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_489_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_493_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_494_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_495_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_496_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_499_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_500_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_505_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_506_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_515_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_517_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_519_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_521_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_522_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_523_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_525_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_529_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_533_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_535_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_536_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_538_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_539_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_540_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_541_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_542_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_543_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_545_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_546_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_547_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_548_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_557_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\include_pending\batch_559_types.hpp">
+      <Filter>src\include_pending</Filter>
+    </ClInclude>
+    <ClInclude Include="src\thirdparty_glue\curl_upstream\gb_curl_hook.h">
+      <Filter>src\thirdparty_glue\curl_upstream</Filter>
+    </ClInclude>
+    <ClInclude Include="src\thirdparty_glue\lua_cfunction_hooks.inl">
+      <Filter>src\thirdparty_glue</Filter>
+    </ClInclude>
+    <ClInclude Include="include\curl_config.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\gb\hook.hpp">
+      <Filter>include\gb</Filter>
+    </ClInclude>
+    <ClInclude Include="include\gb\libswap.h">
+      <Filter>include\gb</Filter>
+    </ClInclude>
+    <ClInclude Include="include\gb\orig.hpp">
+      <Filter>include\gb</Filter>
+    </ClInclude>
+    <ClInclude Include="include\gt\types_enet.hpp">
+      <Filter>include\gt</Filter>
+    </ClInclude>
+    <ClInclude Include="include\gt\types_inventory.hpp">
+      <Filter>include\gt</Filter>
+    </ClInclude>
+    <ClInclude Include="include\gt\types_options.hpp">
+      <Filter>include\gt</Filter>
+    </ClInclude>
+    <ClInclude Include="include\gt\types_pilot.hpp">
+      <Filter>include\gt</Filter>
+    </ClInclude>
+    <ClInclude Include="include\gt\types_platform.hpp">
+      <Filter>include\gt</Filter>
+    </ClInclude>
+    <ClInclude Include="include\gt\types_verify.hpp">
+      <Filter>include\gt</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="include\gb\orig_symbols.ld">
+      <Filter>include\gb</Filter>
+    </None>
+    <None Include="tools\bisect_hooks.py">
+      <Filter>tools</Filter>
+    </None>
+    <None Include="tools\difftest.py">
+      <Filter>tools</Filter>
+    </None>
+    <None Include="tools\fetch_third_party.py">
+      <Filter>tools</Filter>
+    </None>
+    <None Include="tools\gbpe.py">
+      <Filter>tools</Filter>
+    </None>
+    <None Include="tools\gen_vsproj.py">
+      <Filter>tools</Filter>
+    </None>
+    <None Include="tools\make_batches.py">
+      <Filter>tools</Filter>
+    </None>
+    <None Include="tools\pilot_break_probe.py">
+      <Filter>tools</Filter>
+    </None>
+    <None Include="tools\sigmatch.py">
+      <Filter>tools</Filter>
+    </None>
+    <None Include="tools\vs_build.py">
+      <Filter>tools</Filter>
+    </None>
+    <None Include="build.py">
+      <Filter>docs</Filter>
+    </None>
+    <None Include="README.md">
+      <Filter>docs</Filter>
+    </None>
+    <None Include="CONVENTIONS.md">
+      <Filter>docs</Filter>
+    </None>
+    <None Include="USER-REQUIREMENTS.md">
+      <Filter>docs</Filter>
+    </None>
+    <None Include="SABAH-RAPORU.md">
+      <Filter>docs</Filter>
+    </None>
+    <None Include="third_party\cjson-SWAP.md">
+      <Filter>third_party</Filter>
+    </None>
+    <None Include="third_party\curl-SWAP.md">
+      <Filter>third_party</Filter>
+    </None>
+    <None Include="third_party\enet-SWAP.md">
+      <Filter>third_party</Filter>
+    </None>
+    <None Include="third_party\lua-SWAP.md">
+      <Filter>third_party</Filter>
+    </None>
+    <None Include="third_party\stb_vorbis-SWAP.md">
+      <Filter>third_party</Filter>
+    </None>
+    <None Include="third_party\zlib-SWAP.md">
+      <Filter>third_party</Filter>
+    </None>
+    <None Include="work\disabled_hooks.txt">
+      <Filter>work</Filter>
+    </None>
+    <None Include="work\KNOWN-REGRESSIONS.md">
+      <Filter>work</Filter>
+    </None>
+    <None Include="work\progress.log">
+      <Filter>work</Filter>
+    </None>
+  </ItemGroup>
+</Project>

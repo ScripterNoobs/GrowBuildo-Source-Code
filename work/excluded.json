@@ -1,0 +1,345 @@
+[
+ {
+  "va": "0x140073d70",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x140072850"
+ },
+ {
+  "va": "0x14009adb0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x14030d300"
+ },
+ {
+  "va": "0x1400a6350",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x140017730"
+ },
+ {
+  "va": "0x1400aa9c0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x14030d300"
+ },
+ {
+  "va": "0x1400c6740",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x14001e9c0"
+ },
+ {
+  "va": "0x1401759f0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1402c5220"
+ },
+ {
+  "va": "0x1401767a0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1405c3b10"
+ },
+ {
+  "va": "0x14017e1b0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x140120db0"
+ },
+ {
+  "va": "0x140241080",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x140aec2d0"
+ },
+ {
+  "va": "0x14025ba10",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1405c3b10"
+ },
+ {
+  "va": "0x140263150",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1401b1cf0"
+ },
+ {
+  "va": "0x140264330",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1401bc700"
+ },
+ {
+  "va": "0x1402785d0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1405c3b10"
+ },
+ {
+  "va": "0x1402811d0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x140219540"
+ },
+ {
+  "va": "0x1402811f0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x14021a8b0"
+ },
+ {
+  "va": "0x140281200",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x14021e990"
+ },
+ {
+  "va": "0x1402d7f30",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1405c3b10"
+ },
+ {
+  "va": "0x1402d8f40",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1409d58e0"
+ },
+ {
+  "va": "0x1402eb9e0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x14032dd00",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1403296c0"
+ },
+ {
+  "va": "0x14032dda0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x140328d90"
+ },
+ {
+  "va": "0x140351000",
+  "size": 3,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "jmp *(%rcx)"
+ },
+ {
+  "va": "0x1403f0810",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1403efca0"
+ },
+ {
+  "va": "0x14044c2e0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x140436940"
+ },
+ {
+  "va": "0x1405d8dc0",
+  "size": 3,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "jmp *(%rcx)"
+ },
+ {
+  "va": "0x1405f9d00",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x1405f9d10",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x1405f9d20",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x1406031c0",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x1406031d0",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x1406031e0",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x1406031f0",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x14060c010",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x14060c020",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x14060c040",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x14060c050",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x14060c060",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x140614c00",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x140614c10",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x140614c20",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x140614c30",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x140614c40",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x140614c50",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x1406201e0",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x1406201f0",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x140620200",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x1405ece20"
+ },
+ {
+  "va": "0x140628090",
+  "size": 5,
+  "origin": "proton-sdk-engine",
+  "reason": "thunk-only",
+  "target": "0x140627f00"
+ },
+ {
+  "va": "0x1406f4040",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x1406df890"
+ },
+ {
+  "va": "0x140af1ff0",
+  "size": 5,
+  "origin": "gt-app",
+  "reason": "thunk-only",
+  "target": "0x140af1fe0"
+ }
+]

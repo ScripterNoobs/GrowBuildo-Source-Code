@@ -1,0 +1,85 @@
+enet.patch - Growbuildo-specific changes to pristine ENet.
+
+STATUS: NO HUNK FOLLOWS (text before the first "---"/"diff" line is ignored by
+patch(1), so applying this file is a no-op).  The ENet swap is not
+implemented (GB_ENET_SWAP 0, third_party/enet-SWAP.md): the base the hunks
+would have to apply to is not in third_party/LOCK.json.  This file records the
+Growbuildo delta found in the original image so that the hunks can be written
+against the right base later.
+
+Base (what the hunks must apply to):
+  zpl-c/enet include/enet.h, one of v2.3.7 v2.3.8 v2.3.9 v2.3.10 v2.4.0
+  v2.5.0 (code-equivalent for every function present in the image; they
+  differ only in enet_packet_resize, which LTO removed, in an #ifdef'd
+  ENET_USE_MORE_PEERS option and in the version macros, none of which
+  survives in the image), plus lsalzman/enet compress.c (identical in 1.3.15
+  and 1.3.18; 1.3.18 is in LOCK.json).  Headers downloaded for the comparison:
+  C:/Users/SelahattinGT/gb-dl/enet/zpl-old-headers/zpl-v2.*.h.
+  NOT a base: lsalzman 1.3.18 enet (multi-file, IPv4 only) and zpl 2.6.0 ..
+  2.7.3 (third_party/enet/*): their peer has five command lists and merged
+  outgoing queues, timeouts are sendAttempts based; the original has six
+  lists, needsDispatch and roundTripTimeoutLimit.
+
+Delta inventory (offsets are the original's; the zpl 2.5.0 ENetHost is 11056
+bytes, the original's is 11416 = calloc size in 0x1405bc580; ENetPeer (520),
+ENetChannel (80), ENetOutgoingCommand/ENetIncomingCommand (96), ENetPacket
+(48) and ENetAcknowledgement are unchanged):
+
+ 1. struct _ENetHost, fields inserted after `socket` (+80 bytes net):
+      +0x008 ENetSocket   proxy TCP socket (socket(AF_INET6,SOCK_STREAM,0))
+      +0x010 ENetAddress  address                (upstream +0x008)
+      +0x024 ENetAddress  SOCKS5 relay / proxy address
+      +0x038 uint8[10]    SOCKS5 UDP request header prepended to every
+                          datagram (byte +0x03B = ATYP 1 set by host_create)
+      +0x048 const char*  proxy host name   (getaddrinfo in 0x1405bc580)
+      +0x050 ?            proxy port
+      +0x058 const char*  proxy user name   (RFC 1929)
+      +0x060 const char*  proxy password    (RFC 1929)
+      +0x068 int          proxy state 1..8 (8 = associated)
+      +0x06C incomingBandwidth .. +0x074 bandwidthThrottleEpoch (upstream +0x1C)
+      +0x078 enet_uint32  time of the last proxy keep-alive (10 000 ms)
+      +0x07C mtu, +0x080 randomSeed, +0x084 recalculateBandwidthLimits,
+      +0x088 peers (upstream +0x38) ... +0x2B78 maximumWaitingData
+    fields appended after maximumWaitingData (+0x2B80 .. +0x2C98, 280 bytes):
+      +0x2B80 int     alternative 10-byte packet header on send (client format)
+      +0x2B84 int     proxy enabled
+      +0x2B88 int     alternative header on receive (server format)
+      +0x2B8C int     connect counter (++ in enet_protocol_handle_connect)
+      +0x2B90 time_t  time of the last counter dump
+      +0x2B98 char[256] counter file name, "/home/ubuntu/load/%s_%u"
+                       (address, port) formatted by enet_host_create
+ 2. enet_host_create: creates and configures the proxy TCP socket (non-
+    blocking, IPV6_V6ONLY 0, TCP_NODELAY option written with 0), presets the
+    relay header, formats the counter file name with snprintf (needs a C++
+    TU: the original binds __mingw_snprintf).
+ 3. enet_host_destroy: also closes the proxy socket (host+0x008).
+ 4. enet_host_service: every 10 s (_time64/_difftime64) fopen(file,"w"),
+    fprintf("%d\n", counter), fclose, counter := 0; SOCKS5 greeting / auth /
+    UDP ASSOCIATE state machine on the TCP socket while proxy enabled and
+    state != 8 (rewrites host->address and every peer address with the relay
+    BND.ADDR/BND.PORT); keep-alive send every 10 000 ms; receive path strips
+    the 10-byte relay header and parses the server header format when
+    +0x2B88 is set (peerID at word 3, header sizes 4/6/8/10).
+ 5. enet_protocol_send_outgoing_commands: header buffer is 10 bytes when
+    +0x2B80 is set (u16 a = rand() % (port+1), b = a ^ port,
+    c = ntohs(rand() & 0x61D2 | 0x920D), peerID, sentTime), else upstream
+    4/2 bytes; when proxy is enabled the 10-byte relay header from
+    host+0x038 is prepended as an extra buffer.
+ 6. enet_protocol_handle_connect: ++counter (+0x2B8C).
+ 7. enet_peer_send: fragmentLength = mtu - 34 with the alternative header,
+    else mtu - 28 (upstream), minus 4 with a checksum.
+ 8. enet_time_get support code: the base's global `int clock_gettime(int,
+    struct timespec*)` collides with the inline clock_gettime of mingw-w64
+    v14 <pthread_time.h>; the image's code is upstream's _clock_gettime
+    logic, so the hunk is the rename upstream itself made in 2.6.4
+    (`static int _clock_gettime`).
+ 9. lsalzman compress.c added unchanged (the range coder is not part of zpl
+    enet.h); the application enables it (0x1405bc580).
+
+No modification of the protocol framing beyond items 5/7 was found; items 4
+and 5 are original-client behaviour, off in this client: 0x1405bc580 stores 0
+to +0x2B80 and +0x2B88 after creating the host, and no instruction in the
+image stores to ENetHost+0x2B84 (the host is calloc'ed; the two other
+`mov ...,0x2b84(reg)` stores, 0x140066cc2 and 0x1400c24b6, write the App
+object), so the proxy path is never enabled.  They must still be translated:
+the swap replaces the code, not just the reachable part.

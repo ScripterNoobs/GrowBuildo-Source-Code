@@ -1,0 +1,12 @@
+zlib.patch - Growbuildo-specific changes to pristine zlib 1.4
+(third_party/zlib/zlib-1.4).
+
+This patch is intentionally EMPTY: no hunk follows.  The original image's
+zlib code is upstream 1.4 (adler32.c compress.c crc32.c deflate.c inffast.c
+inflate.c inftrees.c trees.c zutil.c) compiled as C with GCC at -O3 and
+-ffunction-sections, stock zconf.h; 78 of its 79 functions are identical to
+that build in normalized disassembly and the 79th differs only in compiler
+scheduling.  No function without an upstream counterpart was found.
+Evidence: third_party/zlib-SWAP.md and third_party/zlib-map.tsv.  Text before
+the first "---"/"diff" line is ignored by patch(1), so applying this file is
+a no-op.

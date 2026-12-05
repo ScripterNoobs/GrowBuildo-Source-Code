@@ -1,0 +1,80 @@
+va	size	kind	source	upstream_symbol	hook_impl	evidence	sim_O3	sim_O2	ext_callers
+0x140af2a10	322	internal	trees.c	_tr_align	_tr_align	normalized disassembly identical to upstream -O3	1.0	0.863	
+0x140af2b60	138	internal	trees.c	_tr_flush_bits	_tr_flush_bits	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140af2c00	2074	internal	trees.c	_tr_flush_block	_tr_flush_block	normalized disassembly identical to upstream -O3	1.0	0.615	
+0x140af3420	325	internal	trees.c	_tr_init	_tr_init	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140af3580	442	internal	trees.c	_tr_stored_block	_tr_stored_block	normalized disassembly identical to upstream -O3	1.0	0.301	
+0x140af3740	203	internal	trees.c	_tr_tally	_tr_tally	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140af4400	8	api	adler32.c	adler32	adler32	8-byte body mov r8d,r8d; jmp adler32_z (identical to upstream -O3)	1.0	1.0	
+0x140af4410	198	api	adler32.c	adler32_combine	adler32_combine	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140af44e0	198	api	adler32.c	adler32_combine64	adler32_combine64	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140af45b0	1571	api	adler32.c	adler32_z	adler32_z	normalized disassembly identical to upstream -O3	1.0	0.709	
+0x140af5f00	2980	static	trees.c	build_tree	gb_zlib_build_tree	normalized disassembly identical to upstream -O3	1.0	0.129	
+0x140b01f60	49	api	compress.c	compress	compress	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b01fa0	49	api	compress.c	compress2	compress2	normalized disassembly identical to upstream -O3	1.0	1.0	0x1404a7550
+0x140b01fe0	320	api	compress.c	compress2_z	compress2_z	normalized disassembly identical to upstream -O3	1.0	0.58	
+0x140b02120	43	api	compress.c	compressBound	compressBound	normalized disassembly identical to upstream -O3	1.0	1.0	0x1404a7550
+0x140b02150	47	api	compress.c	compressBound_z	compressBound_z	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b02180	1102	static	trees.c	compress_block	gb_zlib_compress_block	normalized disassembly identical to upstream -O3	1.0	0.313	
+0x140b025d0	22	api	compress.c	compress_z	compress_z	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b052b0	8	api	crc32.c	crc32	crc32	8-byte body mov r8d,r8d; jmp crc32_z (identical to upstream -O3)	1.0	1.0	0x14062dfe0
+0x140b052c0	277	api	crc32.c	crc32_combine	crc32_combine	normalized disassembly identical to upstream -O3	1.0	0.795	
+0x140b05400	277	api	crc32.c	crc32_combine64	crc32_combine64	normalized disassembly identical to upstream -O3	1.0	0.795	
+0x140b05540	157	api	crc32.c	crc32_combine_gen	crc32_combine_gen	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b055e0	157	api	crc32.c	crc32_combine_gen64	crc32_combine_gen64	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b05680	76	api	crc32.c	crc32_combine_op	crc32_combine_op	normalized disassembly identical to upstream -O3	1.0	0.596	
+0x140b05700	2569	api	crc32.c	crc32_z	crc32_z	normalized disassembly identical to upstream -O3	1.0	0.126	
+0x140b13890	113	api	deflate.c	deflate	deflate	normalized disassembly identical to upstream -O3	1.0	0.028	
+0x140b13940	6321	clone	deflate.c	deflate.part.0	gb_zlib_deflate_part0	normalized disassembly identical to upstream -O3	1.0	0.554	
+0x140b15200	827	api	deflate.c	deflateBound	deflateBound	normalized disassembly identical to upstream -O3	1.0	0.047	
+0x140b15540	623	api	deflate.c	deflateBound_z	deflateBound_z	normalized disassembly identical to upstream -O3	1.0	0.185	
+0x140b157b0	721	api	deflate.c	deflateCopy	deflateCopy	normalized disassembly identical to upstream -O3	1.0	0.688	
+0x140b15a90	280	api	deflate.c	deflateEnd	deflateEnd	normalized disassembly identical to upstream -O3	1.0	0.316	
+0x140b15bb0	210	api	deflate.c	deflateGetDictionary	deflateGetDictionary	normalized disassembly identical to upstream -O3	1.0	0.303	
+0x140b15c90	968	api	deflate.c	deflateInit2_	deflateInit2_	normalized disassembly identical to upstream -O3	1.0	0.606	
+0x140b16060	760	api	deflate.c	deflateInit_	deflateInit_	normalized disassembly identical to upstream -O3	1.0	0.023	
+0x140b16360	1487	api	deflate.c	deflateParams	deflateParams	normalized disassembly identical to upstream -O3	1.0	0.127	
+0x140b16930	126	api	deflate.c	deflatePending	deflatePending	normalized disassembly identical to upstream -O3	1.0	0.356	
+0x140b169c0	682	api	deflate.c	deflatePrime	deflatePrime	normalized disassembly identical to upstream -O3	1.0	0.394	
+0x140b16c80	568	api	deflate.c	deflateReset	deflateReset	normalized disassembly identical to upstream -O3	1.0	0.305	
+0x140b16ec0	397	api	deflate.c	deflateResetKeep	deflateResetKeep	normalized disassembly identical to upstream -O3	1.0	0.44	
+0x140b17080	785	api	deflate.c	deflateSetDictionary	deflateSetDictionary	normalized disassembly identical to upstream -O3	1.0	0.246	
+0x140b173c0	110	api	deflate.c	deflateSetHeader	deflateSetHeader	normalized disassembly identical to upstream -O3	1.0	0.4	
+0x140b17430	126	api	deflate.c	deflateTune	deflateTune	normalized disassembly identical to upstream -O3	1.0	0.339	
+0x140b174b0	110	api	deflate.c	deflateUsed	deflateUsed	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b17790	1572	static	deflate.c	deflate_fast	gb_zlib_deflate_fast	normalized disassembly identical to upstream -O3	1.0	0.375	
+0x140b17dc0	1975	static	deflate.c	deflate_slow	gb_zlib_deflate_slow	normalized disassembly identical to upstream -O3	1.0	0.347	
+0x140b18580	1872	static	deflate.c	deflate_stored	gb_zlib_deflate_stored	normalized disassembly identical to upstream -O3	1.0	0.329	
+0x140b1d6d0	1400	static	deflate.c	fill_window	gb_zlib_fill_window	normalized disassembly identical to upstream -O3	1.0	0.274	
+0x140b2ac40	8	api	crc32.c	get_crc_table	get_crc_table	lea rax,[table/"1.4"]; ret - unique by referenced object (crc_table 0x140d179a0 / "1.4" 0x140cfe3a0)	1.0	1.0	
+0x140b33d40	10055	api	inflate.c	inflate	inflate	normalized disassembly identical to upstream -O3	1.0	0.126	0x1404c13a0,0x1405cee10,0x14063bb20,0x140b38930
+0x140b364c0	78	api	inflate.c	inflateCodesUsed	inflateCodesUsed	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b36510	588	api	inflate.c	inflateCopy	inflateCopy	normalized disassembly identical to upstream -O3	1.0	0.483	
+0x140b36760	120	api	inflate.c	inflateEnd	inflateEnd	normalized disassembly identical to upstream -O3	1.0	0.273	0x1404c13a0,0x1405cee10,0x14063bb20,0x140b17520,0x140b17650,0x140b2b460,0x140b2b590,0x140b38930
+0x140b367e0	180	api	inflate.c	inflateGetDictionary	inflateGetDictionary	normalized disassembly identical to upstream -O3	1.0	0.404	
+0x140b368a0	76	api	inflate.c	inflateGetHeader	inflateGetHeader	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b368f0	256	api	inflate.c	inflateInit2_	inflateInit2_	normalized disassembly identical to upstream -O3	1.0	1.0	0x140b2b4e0
+0x140b369f0	394	api	inflate.c	inflateInit_	inflateInit_	normalized disassembly vs upstream -O3 0.571; = -O3 -fno-strict-aliasing except one reordered load	0.571	0.021	0x1404c13a0,0x1405cee10,0x14063bb20,0x140b175a0
+0x140b36b80	108	api	inflate.c	inflateMark	inflateMark	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b36bf0	146	api	inflate.c	inflatePrime	inflatePrime	normalized disassembly identical to upstream -O3	1.0	0.562	
+0x140b36c90	433	api	inflate.c	inflateReset	inflateReset	normalized disassembly identical to upstream -O3	1.0	0.078	
+0x140b36e50	226	api	inflate.c	inflateReset2	inflateReset2	normalized disassembly identical to upstream -O3	1.0	0.172	0x140b38930
+0x140b36f40	192	api	inflate.c	inflateResetKeep	inflateResetKeep	normalized disassembly identical to upstream -O3	1.0	0.132	
+0x140b37000	261	api	inflate.c	inflateSetDictionary	inflateSetDictionary	normalized disassembly identical to upstream -O3	1.0	0.272	
+0x140b37110	867	api	inflate.c	inflateSync	inflateSync	normalized disassembly identical to upstream -O3	1.0	0.12	
+0x140b37480	85	api	inflate.c	inflateSyncPoint	inflateSyncPoint	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b374e0	72	api	inflate.c	inflateUndermine	inflateUndermine	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b37530	128	api	inflate.c	inflateValidate	inflateValidate	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b375c0	4907	internal	inffast.c	inflate_fast	inflate_fast	normalized disassembly identical to upstream -O3	1.0	0.121	
+0x140b38900	46	internal	inftrees.c	inflate_fixed	inflate_fixed	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b38d40	3521	internal	inftrees.c	inflate_table	inflate_table	normalized disassembly identical to upstream -O3	1.0	0.208	
+0x140b3a2f0	554	static	deflate.c	longest_match	gb_zlib_longest_match	normalized disassembly identical to upstream -O3	1.0	0.815	
+0x140b4e5e0	274	clone	trees.c	pqdownheap.constprop.0	gb_zlib_pqdownheap_smallest	normalized disassembly identical to upstream -O3	1.0	0.658	
+0x140b51aa0	570	static	trees.c	scan_tree	gb_zlib_scan_tree	normalized disassembly identical to upstream -O3	1.0	0.277	
+0x140b56ba0	2242	static	trees.c	send_tree	gb_zlib_send_tree	normalized disassembly identical to upstream -O3	1.0	0.324	
+0x140b676b0	288	static	inflate.c	updatewindow	gb_zlib_updatewindow	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b6c750	34	api	zutil.c	zError	zError	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b6c7a0	11	internal	zutil.c	zcalloc	zcalloc	normalized disassembly identical to upstream -O3	1.0	1.0	
+0x140b6c7b0	8	internal	zutil.c	zcfree	zcfree	mov rcx,rdx; jmp free-thunk 0x1409e15b8 (identical; 0x140b1d6c0 is the same shape but jumps elsewhere)	1.0	1.0	
+0x140b6c7d0	6	api	zutil.c	zlibCompileFlags	zlibCompileFlags	mov eax,0x65; ret (identical; only zlibCompileFlags returns 0x65 here)	1.0	1.0	
+0x140b6c7e0	8	api	zutil.c	zlibVersion	zlibVersion	lea rax,[table/"1.4"]; ret - unique by referenced object (crc_table 0x140d179a0 / "1.4" 0x140cfe3a0)	1.0	1.0	

@@ -1,0 +1,9 @@
+out/
+src_pending/
+__pycache__/
+*.pyc
+*.vcxproj.user
+.vs/
+*.exe
+*.o
+*.map

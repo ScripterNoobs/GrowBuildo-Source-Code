@@ -1,0 +1,117 @@
+# Whitelist approach: ignore everything at the top level by default, then
+# re-include only the files/folders that belong in the repo. A new project
+# folder dropped into the root is ignored automatically; to start tracking
+# one, add a "!/FolderName/" line below.
+/*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/LICENSE.md
+!/license.txt
+!/Programmer Readme.txt
+!/base_setup.bat
+!/CopyStuffToPi.bat
+!/MakeZipOfThirdPartyLibs.bat
+!/ArduboySim/
+!/RTBareBones/
+!/RTConsole/
+!/RTLooneyLadders/
+!/RTPack/
+!/RTShader/
+!/RTSimpleApp/
+!/shared/
+!/tests/
+!/docs/
+
+# Must never be committed (see AGENTS.md), kept explicit even though the
+# top-level whitelist already excludes it
+agents_secret.md
+
+# Build/IDE junk (applies inside the whitelisted folders too)
+*.zip
+*.ncb
+*.bsc
+*.pch
+*.sbr
+*.ilk
+*.idb
+*.obj
+*.DS_Store
+*.pdb
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.recipe
+*.vcxproj.user
+.vs
+xcuserdata
+**/.cache
+**/bin/log.txt
+**/bin/*.exe
+*/windows_vs2017/x64
+*/windows_vs2017/Win32
+*/windows_vs2017/*/x64
+*/windows_vs2017/*/Win32
+*/windows_vs/x64
+*/windows_vs/Win32
+*/windows_vs/*/x64
+*/windows_vs/*/Win32
+*.obj.dt.*
+*.FileListAbsolute.txt
+*/html5/WebLoaderData
+*/html5/temp*
+*/html5/*.wasm
+*/html5/*.data
+*/html5/*.js
+*/html5/*.html
+
+# RTSimpleApp
+RTSimpleApp/media/interface/*.rttex
+RTSimpleApp/media/interface/*.rtfont
+RTSimpleApp/bin/
+RTSimpleApp/build
+RTSimpleApp/linux/build
+RTSimpleApp/AndroidGradle/app/libs/fmod.jar
+
+# RTBareBones
+RTBareBones/build
+RTBareBones/linux/build
+
+# RTPack
+RTPack/linux/build
+RTPack/source/PVRTexLib
+RTPack.vcxproj.FileListAbsolute.txt
+
+# RTConsole
+RTConsole/windows_vc2017/RTConsole.vcxproj
+RTConsole/windows_vc2017/RTConsole.vcxproj.filters
+RTConsole/build
+RTConsole/bin/RTConsole
+
+# RTLooneyLadders
+RTLooneyLadders/bin/
+RTLooneyLadders/windows/x64
+RTLooneyLadders/windows/save.dat
+RTLooneyLadders/windows/log.txt
+
+# tests (goldens and captures are GPU/driver specific, so per-machine and
+# untracked; only the harness scripts are in the repo)
+tests/output/
+tests/goldens/
+
+# shared (third-party libs and local-only bits)
+shared/win/opencv
+shared/win/opencv_contrib
+shared/win/fmodstudio
+shared/win/libVLC
+shared/html5/fmodstudio
+shared/android/optional_src/libs/f
+shared/android/optional_src/libs/libcurl_ssl
+shared/android/optional_src/libs/libcurl-android
+shared/android/optional_src/libs/libopenssl
+shared/android/optional_src/libs/fmodstudio
+shared/win/utils/log.txt
+shared/addons/whisper.cpp
+shared/addons/WhisperModded
+shared/.vscode

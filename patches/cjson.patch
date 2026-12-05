@@ -1,0 +1,9 @@
+cjson.patch - Growbuildo-specific changes to pristine cJSON 1.7.10
+(third_party/cjson/cJSON-1.7.10).
+
+This patch is intentionally EMPTY: no hunk follows.  The original image's
+cJSON code is upstream 1.7.10 compiled as C (UCRT stdio) under GCC LTO; no
+function without an upstream counterpart and no diverging body was found.
+Evidence: third_party/cjson-SWAP.md (sections 2 and 4) and
+third_party/cjson-map.tsv.  Text before the first "---"/"diff" line is
+ignored by patch(1), so applying this file is a no-op.

@@ -1,0 +1,36 @@
+Growbuildo delta against pristine Lua 5.4.8 (third_party/lua/lua-5.4.8,
+lua-5.4.8.tar.gz sha256 4f18ddae154e793e46eeab727c59ef1c0c0c2b744e7b94219710d76f530629ae).
+
+The swap build does NOT apply this file: the sources stay pristine and
+src/thirdparty_glue/lua_upstream.cpp defines the same macro (and the helper,
+as a static function) before #including them.  The patch is the reviewable
+record of the only configuration difference; apply with
+    cd third_party/lua/lua-5.4.8 && git apply ../../../patches/lua.patch
+to obtain an equivalent standalone tree.
+
+Comparison of the original Lua code with this build found no modified Lua
+function (third_party/lua-SWAP.md).  The two Growbuildo-specific functions
+listed among the original Lua functions (0x140910580 task sleep,
+0x140910740 managed task resume) are client lua_CFunctions written against
+the public Lua API; they are in src/thirdparty_glue/lua_growbuildo.c.
+
+--- a/src/luaconf.h
++++ b/src/luaconf.h
+@@ -794,6 +794,17 @@
+ ** without modifying the main part of the file.
+ */
+ 
++/*
++** Growbuildo build (src/thirdparty_glue/lua_upstream.cpp): the image has no
++** __mingw_fprintf, so the error-message writer used only by luaL_newstate's
++** panic and warning functions (both absent from the original client, which
++** creates its states with lua_newstate) goes to the UCRT printf core.
++*/
++#include <stdio.h>
++#include <stdarg.h>
++void gb_lua_writestringerror (const char *fmt, ...);
++#define lua_writestringerror(s,p)	gb_lua_writestringerror((s), (p))
++
+ 
+ 
+ 

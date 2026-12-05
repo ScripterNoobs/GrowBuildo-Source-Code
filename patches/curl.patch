@@ -1,0 +1,11 @@
+curl.patch - Growbuildo-specific changes to pristine libcurl 8.23.0
+(third_party/curl/curl-8.23.0).
+
+This patch is intentionally EMPTY: no hunk follows.  All 1621 curl functions of
+the original image are instruction-for-instruction identical (normalized
+disassembly) to the pristine 8.23.0 sources built with the configuration in
+include/curl_config.h, with identical call targets and identical referenced
+constants; the curl part of the image contains no function without an upstream
+counterpart.  Evidence: third_party/curl-SWAP.md sections 2 and 4,
+third_party/curl-map.tsv.  Application-side settings (user agent, timeouts,
+protocols, CA file) are made by gt-app code through curl_easy_setopt.

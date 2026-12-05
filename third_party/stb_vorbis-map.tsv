@@ -1,0 +1,28 @@
+va	size	kind	upstream_symbol	upstream_O3_clone	hook_impl	similarity	best_build	external_callers	evidence
+0x14030bfe0	465	static	imdct_step3_iter0_loop	imdct_step3_iter0_loop	gb_stbv_imdct_step3_iter0_loop	1.000	O3	-	identical normalized disassembly
+0x14030c1c0	491	constprop	imdct_step3_inner_r_loop	imdct_step3_inner_r_loop.constprop.0	gb_stbv_imdct_step3_inner_r_loop_k16	1.000	O3	-	identical to upstream .constprop.0 (k1=16)
+0x14030d5e0	76	static	setup_malloc	setup_malloc	gb_stbv_setup_malloc	1.000	O3	-	identical
+0x14030d630	72	static	setup_temp_malloc	setup_temp_malloc	gb_stbv_setup_temp_malloc	1.000	O3	-	identical
+0x14030d680	202	static	ilog	ilog	gb_stbv_ilog	1.000	O3	-	identical (log2_4 table 0x140c240f0)
+0x14030d750	12049	static	inverse_mdct	inverse_mdct	gb_stbv_inverse_mdct	1.000	O3	-	identical
+0x140310670	70	static	float32_unpack	float32_unpack	gb_stbv_float32_unpack	1.000	O3	-	identical; double ldexp (mingwex 0x1409d9fc0) => C TU; returns xmm0
+0x1403106c0	1149	static	init_blocksize	init_blocksize	gb_stbv_init_blocksize	0.388	O3-inl2	-	compute_twiddle_factors/compute_window/compute_bitreverse inlined (sincos 0x1409e16d0, sin); called twice from open with (f,0,blocksize_0)/(f,1,blocksize_1)
+0x140310b40	93	static	get8	get8	gb_stbv_get8	1.000	O3-inl2	-	identical when upstream get8 is not inlined (upstream -O3 with reduced inlining, builds O3-inl2/O3-inl3 in stb_vorbis-SWAP.md)
+0x140310ba0	402	static	get32	get32	gb_stbv_get32	1.000	O3	-	identical
+0x140310d40	2499	static	start_page_no_capturepattern	start_page_no_capturepattern	gb_stbv_start_page_no_capturepattern	1.000	O3	-	identical
+0x140311710	1055	static	codebook_decode_scalar_raw	codebook_decode_scalar_raw	gb_stbv_codebook_decode_scalar_raw	0.792	O3	-	prep_huffman/bit_reverse/binary search inlined
+0x140311b30	777	static	codebook_decode_start	codebook_decode_start	gb_stbv_codebook_decode_start	0.792	O3	-	lookup_type==0 -> error 21 (VORBIS_invalid_stream); DECODE_VQ inlined
+0x140311e40	1529	static	codebook_decode_deinterleave_repeat	codebook_decode_deinterleave_repeat	gb_stbv_codebook_decode_deinterleave_repeat	0.911	O3	-	8 args (stack 0xa0..0xb8)
+0x140312440	3697	static	decode_residue	decode_residue	gb_stbv_decode_residue	1.000	O3	-	identical
+0x1403132c0	411	static	start_packet	start_packet	gb_stbv_start_packet	1.000	O3	-	identical
+0x140313460	411	static	next_segment	next_segment	gb_stbv_next_segment	0.548	O3	-	start_page inlined (Ogg capture pattern 4F 67 67 53)
+0x140313600	543	static	get8_packet_raw	get8_packet_raw	gb_stbv_get8_packet_raw	0.611	O3-inl3	-	next_segment/start_page inlined; errors 30/32
+0x140313820	106	static	get32_packet	get32_packet	gb_stbv_get32_packet	1.000	O3-inl2	-	identical when upstream get8_packet is inlined into it (upstream -O3 with reduced inlining, builds O3-inl2/O3-inl3 in stb_vorbis-SWAP.md): 4x get8_packet_raw + valid_bits=0
+0x140313890	687	static	get_bits	get_bits	gb_stbv_get_bits	0.696	O3	-	recursive n>24 split; get8_packet_raw inlined
+0x140313b40	4519	isra	vorbis_decode_packet_rest	vorbis_decode_packet_rest.isra.0	gb_stbv_vorbis_decode_packet_rest	0.969	O3	-	.isra drops unused left_end: call site 0x140315188 passes f,len,mode,left_start,[20]right_start,[28]right_end,[30]p_left
+0x140314cf0	2091	static	vorbis_decode_packet	vorbis_decode_packet	gb_stbv_vorbis_decode_packet	0.821	O3	-	vorbis_decode_initial inlined
+0x14031a440	1417	static	vorbis_finish_frame	vorbis_finish_frame	gb_stbv_vorbis_finish_frame	1.000	O3	-	identical
+0x14031a9d0	1431	static	vorbis_deinit	vorbis_deinit	gb_stbv_vorbis_deinit	0.994	O3	-	0.994
+0x14031af70	12111	constprop	stb_vorbis_open_file_section	stb_vorbis_open_file_section.constprop.0	gb_stbv_open_file_section	0.516	O3-inl2	-	args (file,error,length); close_on_free=1 stored at 0x14031afd2, alloc=NULL; memset 0x770=sizeof(stb_vorbis) v1.22; start_decoder/vorbis_init/vorbis_pump_first_frame inlined
+0x14031f8b0	9418	extern API	stb_vorbis_decode_filename	stb_vorbis_decode_filename	stb_vorbis_decode_filename	0.989	O3	0x1403183a0	only external entry (app 0x1403183a0 @0x1403195b3); returns -1/-2 like v1.22; open_filename/open_file/get_frame_short_interleaved/convert_channels_short_interleaved/stb_vorbis_close inlined
+0x140321d80	586	part	prep_huffman	prep_huffman.part.0	gb_stbv_prep_huffman_part	0.765	O3	-	do/while body; callers test valid_bits<=24 and clear acc
