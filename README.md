@@ -1,4 +1,4 @@
-# Growbuildo — C++
+# Growbuildo — C++ (not completed)
 
 Growbuildo.exe istemcisinin C++'a yeniden yapılmış kaynak ağacı. Çevrilen fonksiyonlar
 GCC 16.2 ile derlenir ve orijinal görüntünün üzerine bağlanır (hibrit build). Henüz
